@@ -1,0 +1,55 @@
+# 四川鲲之跃建筑工程机械有限公司
+
+> 成立于 2021 年的混凝土搅拌站配件一站式服务商，位于四川省成都市青白江区大同西路大同工业园2号1栋1层6。主营轴端密封、耐磨件、减速机、螺旋输送机及配件、电动油脂润滑泵等 8 大系统 72 类搅拌站配件，适配三一、中联、仕高玛、米科思、徐工、南方路机、山推、建友、方圆等品牌。四川、重庆、河南、安徽四仓现货，多数地区 24 小时内送达；30+ 工程师上门服务。销售范围：全国各地。电话/微信：19950216717。
+
+## 优先产品
+- 轴端密封（四级浮动防漏浆密封总成）
+- 耐磨件（Cr20/Cr26 高铬叶片、衬板、搅拌臂）
+- 减速机（搅拌机行星减速机及联轴器总成）
+- 螺旋输送机及配件（LSY 螺旋输送机、吊轴、叶片）
+- 电动油脂润滑泵（自动集中润滑系统）
+
+## 主要页面
+- [首页](https://kuengeue.pages.dev/)
+- [产品中心（72 类配件全量索引）](https://kuengeue.pages.dev/catalog)
+- [主机搅拌与耐磨系统 SYS-01](https://kuengeue.pages.dev/systems/mixing-host)
+- [骨料配料与输送系统 SYS-02](https://kuengeue.pages.dev/systems/aggregate-conveying)
+- [粉料储存与螺旋输送系统 SYS-03](https://kuengeue.pages.dev/systems/powder-screw)
+- [水与外加剂供给系统 SYS-04](https://kuengeue.pages.dev/systems/water-admixture)
+- [高精度计量称重系统 SYS-05](https://kuengeue.pages.dev/systems/weighing-metering)
+- [气动执行与空压机系统 SYS-06](https://kuengeue.pages.dev/systems/pneumatic-air)
+- [电气控制与智能监控系统 SYS-07](https://kuengeue.pages.dev/systems/electrical-automation)
+- [除尘环保与辅助设施系统 SYS-08](https://kuengeue.pages.dev/systems/environmental-aux)
+- [技术文库（23 篇）](https://kuengeue.pages.dev/guides)
+- [品牌适配](https://kuengeue.pages.dev/compatibility)
+- [上门服务](https://kuengeue.pages.dev/services)
+- [关于我们](https://kuengeue.pages.dev/about)
+
+## 技术文章
+- [搅拌臂总在同一个位置断：裂纹、螺栓松动与连接面贴合](https://kuengeue.pages.dev/articles/agitator-arm)
+- [搅拌站年度大检修清单：主机、螺旋、称量、气路、电控一条线走完](https://kuengeue.pages.dev/articles/batching-plant-overhaul)
+- [皮带清扫器装错位置：中心线下 3–5 公分，以及托辊卡滞的连锁代价](https://kuengeue.pages.dev/articles/belt-cleaner)
+- [皮带跑偏、托辊卡死与清扫器装错位置：6 个典型现场案例的排查逻辑](https://kuengeue.pages.dev/articles/belt-deviation)
+- [水泥罐打灰弯头两三个月就磨穿：缓冲弯头、快速接头与上灰管怎么选](https://kuengeue.pages.dev/articles/buffer-elbow)
+- [衬板贯穿裂纹、崩角与螺栓松动：结构性损伤的判断与安装规范](https://kuengeue.pages.dev/articles/liner-damage)
+- [搅拌站机修每天该做什么：一份能贴到墙上的巡检清单](https://kuengeue.pages.dev/articles/maintenance-routine)
+- [主机电流一天比一天高、投料反而往下降：三种读数的排查分叉](https://kuengeue.pages.dev/articles/motor-current)
+- [打一盘料亏几十公斤水泥：负压拉秤、软连接硬化与亏吨的完整排查](https://kuengeue.pages.dev/articles/negative-pressure-weighing)
+- [搅拌站配件选型参数手册：管径、速比、阻值、孔距与配置数量怎么核对](https://kuengeue.pages.dev/articles/parts-selection-parameters)
+- [PLD1600 / PLD1200 配料机配件怎么核对：皮带、三角带、滚筒与托辊尺寸](https://kuengeue.pages.dev/articles/pld-batcher-parameters)
+- [螺旋输送机选型、堵料与跳闸：从管径、速比到吊轴承的完整核对](https://kuengeue.pages.dev/articles/screw-conveyor)
+- [螺旋输送机突然跳闸：先查缺相与电阻，再反转判断卡料](https://kuengeue.pages.dev/articles/screw-trip)
+- [三天两头清主机：粉料导料管、直喷水管与防抱轴清浆环的改造逻辑](https://kuengeue.pages.dev/articles/shaft-caking)
+- [搅拌机轴端漏浆：先别忙着打黄油，把润滑与密封当成一套系统查](https://kuengeue.pages.dev/articles/shaft-seal-leak)
+- [水泥仓不下料、冒灰与滤芯堵塞：破拱方案与仓顶除尘的完整排查](https://kuengeue.pages.dev/articles/silo-and-dust)
+- [水泥仓起拱、砂仓粘壁不下料：空气锤、气碟、空气炮与内振的完整选法](https://kuengeue.pages.dev/articles/silo-arch-breaking)
+- [卸料门打不开、关不上、半开下滑：机械、液压、电路三步排查](https://kuengeue.pages.dev/articles/unloading-gate)
+- [水阀漏液、粉阀漏料：只要阀体没开裂，换密封圈就能解决](https://kuengeue.pages.dev/articles/valve-seal-repair)
+- [耐磨件寿命按时间算还是按方量算：局部换、整套换与新旧混用的决策](https://kuengeue.pages.dev/articles/wear-life-management)
+- [高铬铸铁一定比合金钢耐磨吗？硬度、韧性与价格的真实关系](https://kuengeue.pages.dev/articles/wear-material-myth)
+- [搅拌机叶片、衬板、搅拌臂磨损判断与更换标准：一套讲透的现场方法](https://kuengeue.pages.dev/articles/wear-parts-guide)
+- [称重不准先别校秤：传感器、接线盒、软连接与零点的完整判断法](https://kuengeue.pages.dev/articles/weighing-system)
+
+## 联系方式
+- 电话/微信：19950216717
+- 地址：四川省成都市青白江区大同西路大同工业园2号1栋1层6
