@@ -316,3 +316,9 @@ A: 分五条线：主机线（打黄油、检查电机减速机、油位与电�
 - [联轴器气缸更换，卸料门与传动异响处理](https://kuengeue.pages.dev/cases/lianzhouqi-qigang-genghuan.html): 搅拌主机联轴器磨损异响、卸料门气缸漏气无力，联轴器与气缸现货更换实拍。
 - [搅拌站控制系统检修，称重不准与操作台故障处理](https://kuengeue.pages.dev/cases/kongzhi-xitong-jianxiu.html): 称重漂移、配料不准、操作台按钮失灵，控制系统与称重传感器检修校准实拍。
 - [水泥仓配件与仓顶检修，料位与破拱处理](https://kuengeue.pages.dev/cases/shuini-cang-peijian.html): 水泥仓下料不畅、破拱失效、仓顶检修，水泥仓配件整车发货与上仓检修实拍。
+
+- 轴端密封产品页: https://kuengeue.pages.dev/products/zhouduan-mifeng.html
+- 耐磨件产品页: https://kuengeue.pages.dev/products/naimojianshi.html
+- 减速机产品页: https://kuengeue.pages.dev/products/jiansuji.html
+- 螺旋输送机及配件产品页: https://kuengeue.pages.dev/products/luoxuan-shusongji.html
+- 电动油脂润滑泵产品页: https://kuengeue.pages.dev/products/runhuabeng.html
