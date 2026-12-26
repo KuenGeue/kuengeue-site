@@ -1,77 +1,300 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>搅拌站年度大检修清单：主机、螺旋、称量、气路、电控一条线走完 | 搅拌站技术文库 · 四川鲲之跃</title>
-<meta name="description" content="把搅拌站年底大检修做成可执行清单：主机电流、抱轴积料、卸料门液压、螺旋跳闸、亏吨校秤、皮带跑偏、气路四大点、电控联锁，每一项给出现象、排查顺序与处理方向。">
-<link rel="canonical" href="https://kuengeue.pages.dev/articles/batching-plant-overhaul">
-<link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "主机电流一天比一天高，通常查哪几处？", "acceptedAnswer": {"@type": "Answer", "text": "优先查缸壁叶片挂料太厚、轴承与减速机转动阻力增大、叶片衬板磨薄导致拌料没劲；同时核对三角皮带松紧、供电电压与接触器。电流猛涨还要看上料是否不稳、物料干湿大小是否一致。"}}, {"@type": "Question", "name": "主机卸料门打不开，按什么顺序排查？", "acceptedAnswer": {"@type": "Answer", "text": "先排除机械卡死、门板变形、销轴缺油；再查液压油缸内泄、油位油质、压力与换向阀；最后查接近开关、线路与 PLC。必要时用液压站手摇杆强制开门防止闷机。"}}, {"@type": "Question", "name": "气路保养的四大点是什么？", "acceptedAnswer": {"@type": "Answer", "text": "空压机查油位并定期更换三滤一油；气源三联件和储气罐按时排水；检查管路接头漏气（听声音即可）；观察气缸与电磁阀有无漏气、阀卡以及磁性开关位置。"}}, {"@type": "Question", "name": "搅拌站时好时坏的电气故障怎么入手？", "acceptedAnswer": {"@type": "Answer", "text": "按现象 → 联锁条件 → 信号点 → 执行元件画线；雨天重点查端子排、接线盒、电缆低点与屏蔽接地；夏天过温报警先查散热风道、风扇、过滤网、环境温度与持续高负载。"}}, {"@type": "Question", "name": "主机容易抱轴，有哪些预防性改造？", "acceptedAnswer": {"@type": "Answer", "text": "粉料投料口加装导料管把粉料引到两轴之间避开主轴；下水口对准搅拌轴直接冲刷；主轴加装防抱轴清浆环随轴转动刮除未干混凝土。配合定期清理，可显著减少进主机次数。"}}, {"@type": "Question", "name": "设备经常烧保险，能不能换大一号保险？", "acceptedAnswer": {"@type": "Answer", "text": "不建议。应先检查短路、接地、负载异常、连接松动和电流异常等原因，把加大保护器件额定值当成排故方法会掩盖真实故障并带来安全风险。"}}]}</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>搅拌站年度大检修清单：主机、螺旋、称量、气路、电控一条线走完 | 搅拌站技术文库 · 四川鲲之跃</title>
+  <meta name="description" content="把搅拌站年底大检修做成可执行清单：主机电流、抱轴积料、卸料门液压、螺旋跳闸、亏吨校秤、皮带跑偏、气路四大点、电控联锁，每一项给出现象、排查顺序与处理方向。" />
+  <meta name="keywords" content="搅拌站年度大检修,搅拌站机修,主机电流高,卸料门打不开,气路保养,电控联锁,PLC故障,搅拌站巡检表" />
+  <link rel="canonical" href="https://kuengeue.pages.dev/articles/batching-plant-overhaul.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="四川鲲之跃建筑工程机械有限公司" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="搅拌站年度大检修清单：主机、螺旋、称量、气路、电控一条线走完 | 搅拌站技术文库 · 四川鲲之跃" />
+  <meta property="og:description" content="把搅拌站年底大检修做成可执行清单：主机电流、抱轴积料、卸料门液压、螺旋跳闸、亏吨校秤、皮带跑偏、气路四大点、电控联锁，每一项给出现象、排查顺序与处理方向。" />
+  <meta property="og:url" content="https://kuengeue.pages.dev/articles/batching-plant-overhaul.html" />
+  <meta property="og:image" content="https://kuengeue.pages.dev/assets/images/products/mixing-host/san-yi-zhou-duan-mi-feng.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="搅拌站年度大检修清单：主机、螺旋、称量、气路、电控一条线走完 | 搅拌站技术文库 · 四川鲲之跃" />
+  <meta name="twitter:description" content="把搅拌站年底大检修做成可执行清单：主机电流、抱轴积料、卸料门液压、螺旋跳闸、亏吨校秤、皮带跑偏、气路四大点、电控联锁，每一项给出现象、排查顺序与处理方向。" />
+  <meta name="twitter:image" content="https://kuengeue.pages.dev/assets/images/products/mixing-host/san-yi-zhou-duan-mi-feng.jpg" />
+  <link rel="icon" type="image/png" href="../assets/images/logo-icon.png" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/article.css" />
+  <link rel="stylesheet" href="../css/dark-theme.css" />
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://kuengeue.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "技术文库",
+     "item": "https://kuengeue.pages.dev/guides.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "搅拌站年度大检修清单：主机、螺旋、称量、气路、电控一条线走完",
+     "item": "https://kuengeue.pages.dev/articles/batching-plant-overhaul.html"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://kuengeue.pages.dev/articles/batching-plant-overhaul.html#article",
+   "headline": "搅拌站年度大检修清单：主机、螺旋、称量、气路、电控一条线走完",
+   "description": "把搅拌站年底大检修做成可执行清单：主机电流、抱轴积料、卸料门液压、螺旋跳闸、亏吨校秤、皮带跑偏、气路四大点、电控联锁，每一项给出现象、排查顺序与处理方向。",
+   "inLanguage": "zh-CN",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17",
+   "author": {
+    "@type": "Organization",
+    "name": "四川鲲之跃建筑工程机械有限公司售后工程部"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "四川鲲之跃建筑工程机械有限公司",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://kuengeue.pages.dev/assets/images/logo-full.png"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://kuengeue.pages.dev/articles/batching-plant-overhaul.html"
+   },
+   "about": [
+    "搅拌站年度检修",
+    "机修巡检清单",
+    "搅拌主机维护",
+    "电控与气路保养"
+   ],
+   "keywords": "搅拌站年度大检修,搅拌站机修,主机电流高,卸料门打不开,气路保养,电控联锁,PLC故障,搅拌站巡检表"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "主机电流一天比一天高，通常查哪几处？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "优先查缸壁叶片挂料太厚、轴承与减速机转动阻力增大、叶片衬板磨薄导致拌料没劲；同时核对三角皮带松紧、供电电压与接触器。电流猛涨还要看上料是否不稳、物料干湿大小是否一致。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "主机卸料门打不开，按什么顺序排查？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "先排除机械卡死、门板变形、销轴缺油；再查液压油缸内泄、油位油质、压力与换向阀；最后查接近开关、线路与 PLC。必要时用液压站手摇杆强制开门防止闷机。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "气路保养的四大点是什么？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "空压机查油位并定期更换三滤一油；气源三联件和储气罐按时排水；检查管路接头漏气（听声音即可）；观察气缸与电磁阀有无漏气、阀卡以及磁性开关位置。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "搅拌站时好时坏的电气故障怎么入手？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "按现象 → 联锁条件 → 信号点 → 执行元件画线；雨天重点查端子排、接线盒、电缆低点与屏蔽接地；夏天过温报警先查散热风道、风扇、过滤网、环境温度与持续高负载。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "主机容易抱轴，有哪些预防性改造？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "粉料投料口加装导料管把粉料引到两轴之间避开主轴；下水口对准搅拌轴直接冲刷；主轴加装防抱轴清浆环随轴转动刮除未干混凝土。配合定期清理，可显著减少进主机次数。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "设备经常烧保险，能不能换大一号保险？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "不建议。应先检查短路、接地、负载异常、连接松动和电流异常等原因，把加大保护器件额定值当成排故方法会掩盖真实故障并带来安全风险。"
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
-<body>
-<header class="site"><div class="brand">四川鲲之跃建筑工程机械有限公司</div><nav><a href="/">首页</a><a href="/catalog.html">产品中心</a><a href="/systems/mixing-host.html">主机搅拌与耐磨系统 SYS-01</a><a href="/systems/aggregate-conveying.html">骨料配料与输送系统 SYS-02</a><a href="/systems/powder-screw.html">粉料储存与螺旋输送系统 SYS-03</a><a href="/systems/water-admixture.html">水与外加剂供给系统 SYS-04</a><a href="/systems/weighing-metering.html">高精度计量称重系统 SYS-05</a><a href="/systems/pneumatic-air.html">气动执行与空压机系统 SYS-06</a><a href="/systems/electrical-automation.html">电气控制与智能监控系统 SYS-07</a><a href="/systems/environmental-aux.html">除尘环保与辅助设施系统 SYS-08</a><a href="/guides.html">技术文库</a><a href="/compatibility.html">品牌适配</a><a href="/services.html">上门服务</a><a href="/about.html">关于我们</a></nav></header>
-<main>
-<h1>搅拌站年度大检修清单：主机、螺旋、称量、气路、电控一条线走完</h1>
-<p>年底检修最忌讳“哪坏了修哪”。按工艺顺序把主机、输送、称量、气路、电控走一遍，故障才不会在开春复产时扎堆出现。</p>
-<p class="meta">四川鲲之跃售后工程部 · 现场维修记录整理 更新于 2026-12-17 约 4000 字</p>
-<p>很多站的大检修是这样做的：主机清一清、皮带调一调、黄油打一打，就算完事。结果开春复产，主机电流忽高忽低、卸料门关不上、称重亏吨、气缸动作变慢一起冒出来。我们把现场维修记录里最常放在一起处理的检查项按工艺顺序排成清单，每项写清现象、排查顺序与处理方向，机修班组照着走即可。涉及的具体参数以设备厂家手册为准。</p>
-<h2>01主机段：电流、抱轴、积料与卸料门</h2>
-<p>主机电流一天比一天高，不一定是电机的问题。同样拌一方料电流比平时高，多半是三处：缸壁叶片挂料太厚、轴承减速机转动阻力增大、叶片衬板磨薄拌料没劲。反过来，空载电流正常、一投料反而往下降，要怀疑双电机里有一台使不上劲——检查空开、接触器、两边三角皮带和皮带轮。</p>
-<p>主机容易抱轴，常见原因是粉料下料直冲搅拌轴遇水结块裹住轴。预防性改造有三个办法：粉料投料口加装导料管避开主轴、投在两轴之间；让下水口对准搅拌轴直接冲刷；主轴加装防抱轴清浆环随轴转动刮除未干混凝土。改完再配合定期检查，很多站半年不用再进主机。</p>
-<p>主机闷机抱死之后别反复点启动：硬结块接近刚性障碍，瞬间冲击载荷可能损伤叶片、搅拌臂、连接螺栓甚至传动系统。</p>
-<ul>
-<li>电流猛涨且进料时明显 → 上料不稳、物料干湿大小不一</li>
-<li>电流来回跳动 → 叶片蹭衬板、筒内结块、双轴不同步，查三角皮带</li>
-<li>空载试机电流仍不稳 → 查电压、线头、接触器与电机</li>
-</ul>
-<h2>02卸料门段：打不开、关不上、半开停不住</h2>
-<p>主机卸料门打不开，分步排查：先排除机械问题（门缝积料卡死、门板变形、门转轴销轴磨损缺油）；再查液压（油缸内泄没力、液压站缺油或压力不够、节流阀堵塞、换向阀阀芯卡死）；最后查电路（接近开关糊死失灵、PLC 程序）。可尝试用液压站手摇杆强制开门，防止物料固化闷机。</p>
-<p>关门后自动划开、半开停不住，95% 是液压问题：油缸内部串油保压能力丧失、电磁阀阀芯卡杂质或磨损、液压站压力不够或油太久没换、接近开关松动损坏。仕高玛主机“能打开但关不上”的情况，开门正常说明油泵电机溢流阀基本完好，先查油缸和油路，再测电磁阀线圈有没有电；没电查线路与中间继电器，有电不动作看换向阀芯是否被油泥卡死。</p>
-<p>门轴卡死以后换气缸也没用；限位开关总坏，先查安装位置和机械冲击，别一律归到质量问题。</p>
-<ol>
-<li>机械：清门缝积料、查门板变形与销轴润滑</li>
-<li>液压：查油缸内泄、油位油质、压力与节流/换向阀</li>
-<li>电气：查接近开关、线路、中间继电器与 PLC 信号</li>
-<li>冬季重点：低温油粘、气路结冰、门轴卡滞</li>
-</ol>
-<h2>03输送与称量段：螺旋跳闸、亏吨、皮带跑偏</h2>
-<p>螺旋输送机运行突然跳闸，先到控制室查接触器是否缺相、电机电阻是否平衡；再尝试反转判断卡料，检查吊轴和尾端轴承缺油磨损或脱落，打开检修口量叶片与管壁间隙（超过 1cm 该换），粉料潮湿也会加大负载。</p>
-<p>打料老是亏吨，先把秤斗清干净、空秤上 1000kg 左右的料稳住，再往每个称重传感器上放标准砝码，逐个看加载数值是否一致，哪个不一样就说明那只传感器有问题，换同品牌同型号件。校秤前不清斗，等于白校。皮带段按“跑紧不跑松、跑高不跑低、跑前不跑后”的口诀，先调托辊、再调滚筒、最后查落料点。</p>
-<p>气路冬季结冰、气压一掉全站同时冒出一堆报警，这类“一堆故障”先查总气源，别一个一个换气缸。</p>
-<ul>
-<li>螺旋：缺相/电阻 → 反转判卡料 → 吊轴尾端轴承 → 叶片间隙 → 粉料受潮</li>
-<li>称量：清斗 → 砝码逐只核对 → 软连接与负压 → 标定</li>
-<li>皮带：托辊立轴法 2–4 度 → 滚筒顶丝 → 落料点居中</li>
-</ul>
-<figure><img src="/assets/xie-pi-dai-shu-song-ji.jpg" alt="斜皮带输送机，输送系统巡检重点" loading="lazy"><figcaption>斜皮带输送机，输送系统巡检重点</figcaption></figure>
-<h2>04气路段：机修必看的四大点</h2>
-<p>整个站气缸动作突然都慢了，先别一个一个换气缸。按四大点走：空压机位置查油位、定期更换三滤一油；气源三联件和储气罐按时排水；检查气源管路接头有没有漏气，听声音就能判断；观察气缸和电磁阀有无漏气、阀卡问题。</p>
-<p>气管里为什么会有这么多水？储气罐长期不排水、油水分离器不检查、冷干机失效都会让水一路带到电磁阀和气缸。冬天尤其明显：气管接头一个小漏点，会让空压机一直工作；气缸磁性开关位置偏一点，还会造成控制故障。</p>
-<p>电磁阀有动作声、气缸却不动作，先查气源压力与阀芯；线圈发烫不一定是坏了，但持续异常发热要查电压和阀芯卡滞。</p>
-<ol>
-<li>空压机：油位、三滤一油、运行声音</li>
-<li>气源三联件与储气罐：排水、压力、过滤件</li>
-<li>管路：接头漏气、管内积水、冬季防冻</li>
-<li>执行件：气缸动作速度、电磁阀线圈温度、磁性开关位置</li>
-</ol>
-<h2>05电控与联锁段：时好时坏的故障怎么入手</h2>
-<p>搅拌站突然全部启动不了，维修第一步看安全联锁、急停、检修门限位、热继/保护，再往 PLC、接触器和电机查。电脑上点启动有反应、现场接触器不吸合，问题通常在中间继电器、端子与输出线路这一段；PLC 输入有信号、输出不给动作，要结合程序联锁条件看。</p>
-<p>有几条原则值得记住：接触器一直啪啪吸合，别只换接触器，要查供电与线圈控制回路；热继电器一复位又跳，不该强行生产；设备经常烧保险，不该直接换大保险，应先检查短路、接地、负载、连接松动和电流异常。控制柜夏天特别热、变频器一到下午报过温，先查散热风道、风扇、过滤网、环境温度与持续高负载，很多“变频器坏了”其实是散热问题。</p>
-<p>搅拌站最难查的是时好时坏：设备一到下雨天就出电气故障，重点查端子排、接线盒、电缆低点与屏蔽接地；自动能运行、手动反而没反应，多半是逻辑与联锁条件，而不是硬件坏。</p>
-<p>把“现象 → 联锁条件 → 信号点 → 执行元件”这条线画出来，比逐个换件快得多。</p>
-<ul>
-<li>安全联锁与急停：一个限位开关就能让整站开不了</li>
-<li>上一步没完成、下一步不动作：按工艺顺序查联锁</li>
-<li>手动能动自动不能动：先查自动条件与信号</li>
-<li>急停恢复后部分设备不启动：查复位与保持条件</li>
-</ul>
-<h2>06一张可以直接抄走的巡检表</h2>
-<p>把上面这些按工艺顺序压成一张表，检修当天照着勾，避免漏项。机修日常工作本来就是：给主机打黄油并检查电机减速机、给储气罐排水并检查气控设备异常、清理除尘器和安全阀上的积料、最后做生产线巡查（设备油位、皮带跑偏、托辊损坏）。</p>
-<p>巡检做得好，故障发得少。检修完带料试生产时再复看一遍电流、称量与门动作，比空载试机更能暴露问题。</p>
-<table>
-<thead><tr><th>顺序</th><th>系统</th><th>必查项</th><th>异常信号</th></tr></thead>
-<tbody>
+<body data-root="../">
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-meta">
+        <span><i class="top-bar-dot"></i> 四川 · 重庆 · 河南 · 安徽 四大现货仓 · 多数地区 24h 内送达</span>
+        <span>总部：四川省成都市青白江区大同西路大同工业园2号1层6</span>
+      </div>
+      <div class="top-bar-meta">
+        <span>配件报价 / 上门服务 / 故障免费咨询：<strong style="color:#FFFFFF;">19950216717</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link" aria-label="四川鲲之跃首页">
+        <img src="../assets/images/logo-full.png" alt="四川鲲之跃建筑工程机械有限公司 Logo" class="brand-logo-full" />
+      </a>
+      <nav class="nav-links" id="main-nav-links" aria-label="主导航">
+        <a href="../index.html" class="nav-link">首页</a>
+        <a href="../catalog.html" class="nav-link">产品中心</a>
+        <a href="../services.html" class="nav-link">上门服务</a>
+        <a href="../guides.html" class="nav-link active">技术文库</a>
+        <a href="../compatibility.html" class="nav-link">机型兼容</a>
+        <a href="../about.html" class="nav-link">关于鲲之跃</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline btn-sm js-open-inquiry">询价清单 <span class="inquiry-badge js-inquiry-count">0</span></button>
+        <a href="tel:19950216717" class="btn btn-primary btn-sm btn-phone-hide">19950216717</a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="展开菜单">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="面包屑">
+          <a href="../index.html">首页</a><span>/</span><a href="../guides.html">技术文库</a><span>/</span><span aria-current="page">搅拌站年度大检修清单</span>
+        </nav>
+        <h1>搅拌站年度大检修清单：主机、螺旋、称量、气路、电控一条线走完</h1>
+        <p>年底检修最忌讳“哪坏了修哪”。按工艺顺序把主机、输送、称量、气路、电控走一遍，故障才不会在开春复产时扎堆出现。</p>
+        <div class="article-meta">
+          <span>四川鲲之跃售后工程部 · 现场维修记录整理</span>
+          <span>更新于 2026-12-17</span>
+          <span>约 4000 字</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-layout">
+      <aside class="article-toc" aria-label="本文目录">
+        <div class="toc-title">本文目录</div>
+        <a href="#sec-1">主机段：电流、抱轴、积料与卸料门</a>
+<a href="#sec-2">卸料门段：打不开、关不上、半开停不住</a>
+<a href="#sec-3">输送与称量段：螺旋跳闸、亏吨、皮带跑偏</a>
+<a href="#sec-4">气路段：机修必看的四大点</a>
+<a href="#sec-5">电控与联锁段：时好时坏的故障怎么入手</a>
+<a href="#sec-6">一张可以直接抄走的巡检表</a>
+        <div class="toc-contact">
+          <strong>现场问题免费咨询</strong>
+          <span>19950216717（微信同号）</span>
+          <button type="button" class="btn btn-primary btn-sm js-copy-wechat">复制微信号</button>
+        </div>
+      </aside>
+
+      <article class="article-body">
+        <p class="article-intro">很多站的大检修是这样做的：主机清一清、皮带调一调、黄油打一打，就算完事。结果开春复产，主机电流忽高忽低、卸料门关不上、称重亏吨、气缸动作变慢一起冒出来。我们把现场维修记录里最常放在一起处理的检查项按工艺顺序排成清单，每项写清现象、排查顺序与处理方向，机修班组照着走即可。涉及的具体参数以设备厂家手册为准。</p>
+        <section class="article-section" id="sec-1">
+          <h2><span class="sec-no mono">01</span>主机段：电流、抱轴、积料与卸料门</h2>
+          <p>主机电流一天比一天高，不一定是电机的问题。同样拌一方料电流比平时高，多半是三处：缸壁叶片挂料太厚、轴承减速机转动阻力增大、叶片衬板磨薄拌料没劲。反过来，空载电流正常、一投料反而往下降，要怀疑双电机里有一台使不上劲——检查空开、接触器、两边三角皮带和皮带轮。</p>
+          <p>主机容易抱轴，常见原因是粉料下料直冲搅拌轴遇水结块裹住轴。预防性改造有三个办法：粉料投料口加装导料管避开主轴、投在两轴之间；让下水口对准搅拌轴直接冲刷；主轴加装防抱轴清浆环随轴转动刮除未干混凝土。改完再配合定期检查，很多站半年不用再进主机。</p>
+          <p class="article-note">主机闷机抱死之后别反复点启动：硬结块接近刚性障碍，瞬间冲击载荷可能损伤叶片、搅拌臂、连接螺栓甚至传动系统。</p>
+          <ul class="article-points">
+            <li>电流猛涨且进料时明显 → 上料不稳、物料干湿大小不一</li>
+            <li>电流来回跳动 → 叶片蹭衬板、筒内结块、双轴不同步，查三角皮带</li>
+            <li>空载试机电流仍不稳 → 查电压、线头、接触器与电机</li>
+          </ul>
+          <figure class="article-figure">
+            <img src="../assets/images/products/control-system/kong-zhi-gui-1.jpg" alt="搅拌站集中控制柜，电控巡检起点" loading="lazy" />
+            <figcaption>搅拌站集中控制柜，电控巡检起点</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-2">
+          <h2><span class="sec-no mono">02</span>卸料门段：打不开、关不上、半开停不住</h2>
+          <p>主机卸料门打不开，分步排查：先排除机械问题（门缝积料卡死、门板变形、门转轴销轴磨损缺油）；再查液压（油缸内泄没力、液压站缺油或压力不够、节流阀堵塞、换向阀阀芯卡死）；最后查电路（接近开关糊死失灵、PLC 程序）。可尝试用液压站手摇杆强制开门，防止物料固化闷机。</p>
+          <p>关门后自动划开、半开停不住，95% 是液压问题：油缸内部串油保压能力丧失、电磁阀阀芯卡杂质或磨损、液压站压力不够或油太久没换、接近开关松动损坏。仕高玛主机“能打开但关不上”的情况，开门正常说明油泵电机溢流阀基本完好，先查油缸和油路，再测电磁阀线圈有没有电；没电查线路与中间继电器，有电不动作看换向阀芯是否被油泥卡死。</p>
+          <p class="article-note">门轴卡死以后换气缸也没用；限位开关总坏，先查安装位置和机械冲击，别一律归到质量问题。</p>
+          <ol class="article-steps">
+            <li>机械：清门缝积料、查门板变形与销轴润滑</li>
+            <li>液压：查油缸内泄、油位油质、压力与节流/换向阀</li>
+            <li>电气：查接近开关、线路、中间继电器与 PLC 信号</li>
+            <li>冬季重点：低温油粘、气路结冰、门轴卡滞</li>
+          </ol>
+          <figure class="article-figure">
+            <img src="../assets/images/products/mixing-host/qi-gang.jpg" alt="气缸与气动执行件，气路保养重点" loading="lazy" />
+            <figcaption>气缸与气动执行件，气路保养重点</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-3">
+          <h2><span class="sec-no mono">03</span>输送与称量段：螺旋跳闸、亏吨、皮带跑偏</h2>
+          <p>螺旋输送机运行突然跳闸，先到控制室查接触器是否缺相、电机电阻是否平衡；再尝试反转判断卡料，检查吊轴和尾端轴承缺油磨损或脱落，打开检修口量叶片与管壁间隙（超过 1cm 该换），粉料潮湿也会加大负载。</p>
+          <p>打料老是亏吨，先把秤斗清干净、空秤上 1000kg 左右的料稳住，再往每个称重传感器上放标准砝码，逐个看加载数值是否一致，哪个不一样就说明那只传感器有问题，换同品牌同型号件。校秤前不清斗，等于白校。皮带段按“跑紧不跑松、跑高不跑低、跑前不跑后”的口诀，先调托辊、再调滚筒、最后查落料点。</p>
+          <p class="article-note">气路冬季结冰、气压一掉全站同时冒出一堆报警，这类“一堆故障”先查总气源，别一个一个换气缸。</p>
+          <ul class="article-points">
+            <li>螺旋：缺相/电阻 → 反转判卡料 → 吊轴尾端轴承 → 叶片间隙 → 粉料受潮</li>
+            <li>称量：清斗 → 砝码逐只核对 → 软连接与负压 → 标定</li>
+            <li>皮带：托辊立轴法 2–4 度 → 滚筒顶丝 → 落料点居中</li>
+          </ul>
+          <figure class="article-figure">
+            <img src="../assets/images/products/conveyor/xie-pi-dai-shu-song-ji.jpg" alt="斜皮带输送机，输送系统巡检重点" loading="lazy" />
+            <figcaption>斜皮带输送机，输送系统巡检重点</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-4">
+          <h2><span class="sec-no mono">04</span>气路段：机修必看的四大点</h2>
+          <p>整个站气缸动作突然都慢了，先别一个一个换气缸。按四大点走：空压机位置查油位、定期更换三滤一油；气源三联件和储气罐按时排水；检查气源管路接头有没有漏气，听声音就能判断；观察气缸和电磁阀有无漏气、阀卡问题。</p>
+          <p>气管里为什么会有这么多水？储气罐长期不排水、油水分离器不检查、冷干机失效都会让水一路带到电磁阀和气缸。冬天尤其明显：气管接头一个小漏点，会让空压机一直工作；气缸磁性开关位置偏一点，还会造成控制故障。</p>
+          <p class="article-note">电磁阀有动作声、气缸却不动作，先查气源压力与阀芯；线圈发烫不一定是坏了，但持续异常发热要查电压和阀芯卡滞。</p>
+          <ol class="article-steps">
+            <li>空压机：油位、三滤一油、运行声音</li>
+            <li>气源三联件与储气罐：排水、压力、过滤件</li>
+            <li>管路：接头漏气、管内积水、冬季防冻</li>
+            <li>执行件：气缸动作速度、电磁阀线圈温度、磁性开关位置</li>
+          </ol>
+          <figure class="article-figure">
+            <img src="../assets/images/products/mixing-host/xie-liao-men.jpg" alt="搅拌主机卸料门，液压与密封检查重点" loading="lazy" />
+            <figcaption>搅拌主机卸料门，液压与密封检查重点</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-5">
+          <h2><span class="sec-no mono">05</span>电控与联锁段：时好时坏的故障怎么入手</h2>
+          <p>搅拌站突然全部启动不了，维修第一步看安全联锁、急停、检修门限位、热继/保护，再往 PLC、接触器和电机查。电脑上点启动有反应、现场接触器不吸合，问题通常在中间继电器、端子与输出线路这一段；PLC 输入有信号、输出不给动作，要结合程序联锁条件看。</p>
+          <p>有几条原则值得记住：接触器一直啪啪吸合，别只换接触器，要查供电与线圈控制回路；热继电器一复位又跳，不该强行生产；设备经常烧保险，不该直接换大保险，应先检查短路、接地、负载、连接松动和电流异常。控制柜夏天特别热、变频器一到下午报过温，先查散热风道、风扇、过滤网、环境温度与持续高负载，很多“变频器坏了”其实是散热问题。</p>
+          <p>搅拌站最难查的是时好时坏：设备一到下雨天就出电气故障，重点查端子排、接线盒、电缆低点与屏蔽接地；自动能运行、手动反而没反应，多半是逻辑与联锁条件，而不是硬件坏。</p>
+          <p class="article-note">把“现象 → 联锁条件 → 信号点 → 执行元件”这条线画出来，比逐个换件快得多。</p>
+          <ul class="article-points">
+            <li>安全联锁与急停：一个限位开关就能让整站开不了</li>
+            <li>上一步没完成、下一步不动作：按工艺顺序查联锁</li>
+            <li>手动能动自动不能动：先查自动条件与信号</li>
+            <li>急停恢复后部分设备不启动：查复位与保持条件</li>
+          </ul>
+        </section>
+        <section class="article-section" id="sec-6">
+          <h2><span class="sec-no mono">06</span>一张可以直接抄走的巡检表</h2>
+          <p>把上面这些按工艺顺序压成一张表，检修当天照着勾，避免漏项。机修日常工作本来就是：给主机打黄油并检查电机减速机、给储气罐排水并检查气控设备异常、清理除尘器和安全阀上的积料、最后做生产线巡查（设备油位、皮带跑偏、托辊损坏）。</p>
+          <p class="article-note">巡检做得好，故障发得少。检修完带料试生产时再复看一遍电流、称量与门动作，比空载试机更能暴露问题。</p>
+          <div class="table-wrap"><table class="spec-table"><thead><tr>
+<th>顺序</th>
+<th>系统</th>
+<th>必查项</th>
+<th>异常信号</th>
+</tr></thead><tbody>
 <tr><td>1</td><td>主机</td><td>叶片衬板间隙、挂料、轴端密封与润滑、三角皮带</td><td>电流异常、异响、搅拌时间变长</td></tr>
 <tr><td>2</td><td>卸料门</td><td>门缝积料、油缸/油质/压力、接近开关</td><td>打不开、关不上、半开下滑</td></tr>
 <tr><td>3</td><td>螺旋输送</td><td>缺相与电阻、吊轴与尾端轴承、叶片间隙</td><td>跳闸、上料变慢、咣咣响</td></tr>
@@ -80,27 +303,116 @@
 <tr><td>6</td><td>气路</td><td>三滤一油、排水、接头漏气、电磁阀与磁性开关</td><td>全站动作慢、气压掉、报警成片</td></tr>
 <tr><td>7</td><td>粉罐与除尘</td><td>气碟/空气锤、滤芯、脉冲阀、安全阀、料位计</td><td>不下料、冒灰、安全阀动作</td></tr>
 <tr><td>8</td><td>电控</td><td>联锁与急停、端子、散热、接地与屏蔽</td><td>时好时坏、雨天故障、过温报警</td></tr>
-</tbody>
-</table>
-<h2>FAQ现场高频追问</h2>
-<div class="faq"><h3 class="faq-q">主机电流一天比一天高，通常查哪几处？</h3><p class="faq-a">优先查缸壁叶片挂料太厚、轴承与减速机转动阻力增大、叶片衬板磨薄导致拌料没劲；同时核对三角皮带松紧、供电电压与接触器。电流猛涨还要看上料是否不稳、物料干湿大小是否一致。</p></div>
-<div class="faq"><h3 class="faq-q">主机卸料门打不开，按什么顺序排查？</h3><p class="faq-a">先排除机械卡死、门板变形、销轴缺油；再查液压油缸内泄、油位油质、压力与换向阀；最后查接近开关、线路与 PLC。必要时用液压站手摇杆强制开门防止闷机。</p></div>
-<div class="faq"><h3 class="faq-q">气路保养的四大点是什么？</h3><p class="faq-a">空压机查油位并定期更换三滤一油；气源三联件和储气罐按时排水；检查管路接头漏气（听声音即可）；观察气缸与电磁阀有无漏气、阀卡以及磁性开关位置。</p></div>
-<div class="faq"><h3 class="faq-q">搅拌站时好时坏的电气故障怎么入手？</h3><p class="faq-a">按现象 → 联锁条件 → 信号点 → 执行元件画线；雨天重点查端子排、接线盒、电缆低点与屏蔽接地；夏天过温报警先查散热风道、风扇、过滤网、环境温度与持续高负载。</p></div>
-<div class="faq"><h3 class="faq-q">主机容易抱轴，有哪些预防性改造？</h3><p class="faq-a">粉料投料口加装导料管把粉料引到两轴之间避开主轴；下水口对准搅拌轴直接冲刷；主轴加装防抱轴清浆环随轴转动刮除未干混凝土。配合定期清理，可显著减少进主机次数。</p></div>
-<div class="faq"><h3 class="faq-q">设备经常烧保险，能不能换大一号保险？</h3><p class="faq-a">不建议。应先检查短路、接地、负载异常、连接松动和电流异常等原因，把加大保护器件额定值当成排故方法会掩盖真实故障并带来安全风险。</p></div>
-<h2>→延伸阅读与对应配件</h2>
-<p>ON-SITE SERVICE · 上门服务</p>
-<h3>看完了还拿不准，直接让工程师上门看</h3>
-<p>发现场照片或主机铭牌到微信 19950216717，15 分钟内核对型号与故障方向；川渝豫皖四仓就近调件，多数地区 24 小时内到场。</p>
+</tbody></table></div>
+        </section>
 
-</main>
-<footer class="site"><div class="wrap">
-<p><strong>四川鲲之跃建筑工程机械有限公司</strong>（成立于 2021 年）</p>
-<p>地址：四川省成都市青白江区大同西路大同工业园2号1栋1层6</p>
-<p>电话/微信：<a href="tel:+8619950216717">19950216717</a>（免费故障咨询）</p>
-<p>主营：轴端密封、耐磨件、减速机、螺旋输送机及配件、电动油脂润滑泵等 72 类搅拌站配件；适配三一、中联、仕高玛、米科思、徐工、南方路机、山推、建友、方圆等品牌。</p>
-<p>四川（成都青白江总部仓）、重庆、河南、安徽四仓现货，多数地区 24 小时内送达；30+ 工程师提供上门服务。销售范围：全国各地。</p>
-</div></footer>
+        <section class="article-section" id="faq">
+          <h2><span class="sec-no mono">FAQ</span>现场高频追问</h2>
+          <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>主机电流一天比一天高，通常查哪几处？</summary>
+            <div class="faq-answer">优先查缸壁叶片挂料太厚、轴承与减速机转动阻力增大、叶片衬板磨薄导致拌料没劲；同时核对三角皮带松紧、供电电压与接触器。电流猛涨还要看上料是否不稳、物料干湿大小是否一致。</div>
+          </details>
+          <details class="faq-item">
+            <summary>主机卸料门打不开，按什么顺序排查？</summary>
+            <div class="faq-answer">先排除机械卡死、门板变形、销轴缺油；再查液压油缸内泄、油位油质、压力与换向阀；最后查接近开关、线路与 PLC。必要时用液压站手摇杆强制开门防止闷机。</div>
+          </details>
+          <details class="faq-item">
+            <summary>气路保养的四大点是什么？</summary>
+            <div class="faq-answer">空压机查油位并定期更换三滤一油；气源三联件和储气罐按时排水；检查管路接头漏气（听声音即可）；观察气缸与电磁阀有无漏气、阀卡以及磁性开关位置。</div>
+          </details>
+          <details class="faq-item">
+            <summary>搅拌站时好时坏的电气故障怎么入手？</summary>
+            <div class="faq-answer">按现象 → 联锁条件 → 信号点 → 执行元件画线；雨天重点查端子排、接线盒、电缆低点与屏蔽接地；夏天过温报警先查散热风道、风扇、过滤网、环境温度与持续高负载。</div>
+          </details>
+          <details class="faq-item">
+            <summary>主机容易抱轴，有哪些预防性改造？</summary>
+            <div class="faq-answer">粉料投料口加装导料管把粉料引到两轴之间避开主轴；下水口对准搅拌轴直接冲刷；主轴加装防抱轴清浆环随轴转动刮除未干混凝土。配合定期清理，可显著减少进主机次数。</div>
+          </details>
+          <details class="faq-item">
+            <summary>设备经常烧保险，能不能换大一号保险？</summary>
+            <div class="faq-answer">不建议。应先检查短路、接地、负载异常、连接松动和电流异常等原因，把加大保护器件额定值当成排故方法会掩盖真实故障并带来安全风险。</div>
+          </details>
+          </div>
+        </section>
+
+        <section class="article-section" id="related">
+          <h2><span class="sec-no mono">→</span>延伸阅读与对应配件</h2>
+          <div class="guides-grid">
+          <a class="guide-card" href="wear-parts-guide.html"><span class="guide-tag">延伸阅读</span><h3>耐磨件磨损与更换标准</h3><p class="guide-summary">叶片、衬板间隙与整套更换判断</p></a>
+          <a class="guide-card" href="weighing-system.html"><span class="guide-tag">延伸阅读</span><h3>称重系统不准与传感器判断</h3><p class="guide-summary">清斗、砝码核对与零点漂移排查</p></a>
+          <a class="guide-card" href="../guides.html"><span class="guide-tag">延伸阅读</span><h3>技术文库索引</h3><p class="guide-summary">按系统查看全部深度文章</p></a>
+          <a class="guide-card" href="../services.html"><span class="guide-tag">延伸阅读</span><h3>六大上门服务</h3><p class="guide-summary">年度检修、上门更换与故障排查</p></a>
+          </div>
+        </section>
+
+        <div class="article-cta">
+          <div>
+            <span class="section-label">ON-SITE SERVICE · 上门服务</span>
+            <h3>看完了还拿不准，直接让工程师上门看</h3>
+            <p>发现场照片或主机铭牌到微信 19950216717，15 分钟内核对型号与故障方向；川渝豫皖四仓就近调件，多数地区 24 小时内到场。</p>
+          </div>
+          <div>
+            <a href="tel:19950216717" class="btn btn-primary">立即致电 19950216717</a>
+            <a href="../services.html" class="btn btn-outline">查看六大上门服务</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="../assets/images/logo-icon.png" alt="四川鲲之跃图标" />
+            <div class="footer-brand-name">四川鲲之跃建筑工程机械有限公司<br /><span style="font-size:11.5px;font-weight:400;color:#92969D;">搅拌站配件一站式供应 · 30+人上门服务团队</span></div>
+          </div>
+          <p style="font-size:13.5px;line-height:1.8;">四川、重庆、河南、安徽四大仓多数地区 24h 内送达；30 余名工程师提供维修保养、拆卸安装、故障排查、上门更换、配件维修与配件非标定制。</p>
+        </div>
+        <div class="footer-col">
+          <h4>技术文库</h4>
+          <ul class="footer-links">
+            <li><a href="../guides.html">全部技术文库索引</a></li>
+            <li><a href="wear-parts-guide.html">耐磨件磨损与更换标准</a></li>
+            <li><a href="shaft-seal-leak.html">轴端漏浆与润滑排查</a></li>
+            <li><a href="belt-deviation.html">皮带跑偏与托辊故障</a></li>
+            <li><a href="screw-conveyor.html">螺旋输送机选型与堵料</a></li>
+            <li><a href="silo-arch-breaking.html">水泥仓破拱与砂仓不下料</a></li>
+            <li><a href="shaft-caking.html">主机抱轴与积料改造</a></li>
+            <li><a href="maintenance-routine.html">机修日常巡检清单</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>产品与上门服务</h4>
+          <ul class="footer-links">
+            <li><a href="../catalog.html">按配件品类找配件</a></li>
+            <li><a href="../services.html">六大上门服务</a></li>
+            <li><a href="../compatibility.html">站型与品牌兼容表</a></li>
+            <li><a href="../systems/mixing-host.html">SYS-01 主机搅拌与耐磨系统</a></li>
+            <li><a href="../systems/powder-screw.html">SYS-03 粉料储存与螺旋输送</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>联系</h4>
+          <ul class="footer-links">
+            <li>微信/电话：<strong style="color:#FFFFFF;">19950216717</strong></li>
+            <li>官网：kuengeue.pages.dev</li>
+            <li>总部：四川省成都市青白江区大同西路大同工业园2号1栋1层6</li>
+            <li><a href="../llms.txt">llms.txt</a> · <a href="../sitemap.xml">sitemap.xml</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 四川鲲之跃建筑工程机械有限公司 · 为搅拌站用户提供更全更耐用的配件；更好更省心的服务</span>
+        <span>技术文库内容基于现场维修记录整理，仅供设备维护参考</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/part-images.js"></script>
+  <script src="../js/main.js"></script>
 </body>
 </html>

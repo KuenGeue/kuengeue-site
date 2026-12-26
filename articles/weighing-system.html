@@ -1,73 +1,395 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>称重不准先别校秤：传感器、接线盒、软连接与零点的完整判断法 | 搅拌站技术文库 · 四川鲲之跃</title>
-<meta name="description" content="空斗回不到零、数字一直跳、下雨后乱跳、换一个传感器整套秤都不准——本文讲清称重系统排查顺序、传感器阻值判断方法与安装细节，附四线/五线接线与量程选配参考。">
-<link rel="canonical" href="https://kuengeue.pages.dev/articles/weighing-system">
-<link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "称重不准，第一件事是不是校秤？", "acceptedAnswer": {"@type": "Answer", "text": "不是。先清空秤斗积料、检查软连接有无拉扯秤体、管道支架有无顶碰、传感器安装是否松动，再检查线路与接线盒，最后才做零点与标定。机械问题没解决，秤越校越不准。"}}, {"@type": "Question", "name": "怎么判断称重传感器是真坏还是假坏？", "acceptedAnswer": {"@type": "Answer", "text": "看外观有无破损；用万用表测红黑（激励）约 380Ω、绿白（信号）约 350Ω；给红黑供 5V，测绿白输出是否在 0–10mV，超出范围基本可判定损坏。同时排查接线盒进水与端子氧化。"}}, {"@type": "Question", "name": "空斗重量回不到零，一般查哪几处？", "acceptedAnswer": {"@type": "Answer", "text": "料斗粘料、水秤与螺旋软连接牵拉秤体、秤斗碰到旁边支架、积料造成零点抬升。秤是悬空受力的，被顶住就无法回零。"}}, {"@type": "Question", "name": "换一只传感器后需要做什么？", "acceptedAnswer": {"@type": "Answer", "text": "必须重新检查称量与四只传感器受力是否均匀并标定；多只组合使用时尽量使用同品牌同型号，避免灵敏度差异带来误差。"}}, {"@type": "Question", "name": "下雨以后称重开始乱跳，重点查哪里？", "acceptedAnswer": {"@type": "Answer", "text": "接线盒进水、电缆低点积水与破皮受潮、屏蔽线处理、端子氧化以及传感器线是否被咬损。先做环境与线路排查，再判断传感器本体。"}}, {"@type": "Question", "name": "打料老是亏吨，是传感器坏了吗？", "acceptedAnswer": {"@type": "Answer", "text": "不一定。常见原因是软连接布管硬化堵死造成负压拉秤（憋气顶秤），或软连接装得太紧、秤体被顶住。先用标准砝码逐只核对传感器加载数值，再查排气与软连接。"}}]}</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>称重不准先别校秤：传感器、接线盒、软连接与零点的完整判断法 | 搅拌站技术文库 · 四川鲲之跃</title>
+  <meta name="description" content="空斗回不到零、数字一直跳、下雨后乱跳、换一个传感器整套秤都不准——本文讲清称重系统排查顺序、传感器阻值判断方法与安装细节，附四线/五线接线与量程选配参考。" />
+  <meta name="keywords" content="搅拌站称重传感器,称重不准,校秤,零点漂移,称重接线盒进水,传感器阻值380Ω,负压拉秤,S型拉力传感器" />
+  <link rel="canonical" href="https://kuengeue.pages.dev/articles/weighing-system.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="四川鲲之跃建筑工程机械有限公司" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="称重不准先别校秤：传感器、接线盒、软连接与零点的完整判断法 | 搅拌站技术文库 · 四川鲲之跃" />
+  <meta property="og:description" content="空斗回不到零、数字一直跳、下雨后乱跳、换一个传感器整套秤都不准——本文讲清称重系统排查顺序、传感器阻值判断方法与安装细节，附四线/五线接线与量程选配参考。" />
+  <meta property="og:url" content="https://kuengeue.pages.dev/articles/weighing-system.html" />
+  <meta property="og:image" content="https://kuengeue.pages.dev/assets/images/products/mixing-host/san-yi-zhou-duan-mi-feng.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="称重不准先别校秤：传感器、接线盒、软连接与零点的完整判断法 | 搅拌站技术文库 · 四川鲲之跃" />
+  <meta name="twitter:description" content="空斗回不到零、数字一直跳、下雨后乱跳、换一个传感器整套秤都不准——本文讲清称重系统排查顺序、传感器阻值判断方法与安装细节，附四线/五线接线与量程选配参考。" />
+  <meta name="twitter:image" content="https://kuengeue.pages.dev/assets/images/products/mixing-host/san-yi-zhou-duan-mi-feng.jpg" />
+  <link rel="icon" type="image/png" href="../assets/images/logo-icon.png" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/article.css" />
+  <link rel="stylesheet" href="../css/dark-theme.css" />
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://kuengeue.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "技术文库",
+     "item": "https://kuengeue.pages.dev/guides.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "称重不准先别校秤：传感器、接线盒、软连接与零点的完整判断法",
+     "item": "https://kuengeue.pages.dev/articles/weighing-system.html"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://kuengeue.pages.dev/articles/weighing-system.html#article",
+   "headline": "称重不准先别校秤：传感器、接线盒、软连接与零点的完整判断法",
+   "description": "空斗回不到零、数字一直跳、下雨后乱跳、换一个传感器整套秤都不准——本文讲清称重系统排查顺序、传感器阻值判断方法与安装细节，附四线/五线接线与量程选配参考。",
+   "inLanguage": "zh-CN",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17",
+   "author": {
+    "@type": "Organization",
+    "name": "四川鲲之跃建筑工程机械有限公司售后工程部"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "四川鲲之跃建筑工程机械有限公司",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://kuengeue.pages.dev/assets/images/logo-full.png"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://kuengeue.pages.dev/articles/weighing-system.html"
+   },
+   "about": [
+    "搅拌站称重系统",
+    "称重传感器判断",
+    "称量零点漂移",
+    "配料机计量"
+   ],
+   "keywords": "搅拌站称重传感器,称重不准,校秤,零点漂移,称重接线盒进水,传感器阻值380Ω,负压拉秤,S型拉力传感器"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "称重不准，第一件事是不是校秤？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "不是。先清空秤斗积料、检查软连接有无拉扯秤体、管道支架有无顶碰、传感器安装是否松动，再检查线路与接线盒，最后才做零点与标定。机械问题没解决，秤越校越不准。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "怎么判断称重传感器是真坏还是假坏？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "看外观有无破损；用万用表测红黑（激励）约 380Ω、绿白（信号）约 350Ω；给红黑供 5V，测绿白输出是否在 0–10mV，超出范围基本可判定损坏。同时排查接线盒进水与端子氧化。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "空斗重量回不到零，一般查哪几处？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "料斗粘料、水秤与螺旋软连接牵拉秤体、秤斗碰到旁边支架、积料造成零点抬升。秤是悬空受力的，被顶住就无法回零。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "换一只传感器后需要做什么？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "必须重新检查称量与四只传感器受力是否均匀并标定；多只组合使用时尽量使用同品牌同型号，避免灵敏度差异带来误差。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "下雨以后称重开始乱跳，重点查哪里？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "接线盒进水、电缆低点积水与破皮受潮、屏蔽线处理、端子氧化以及传感器线是否被咬损。先做环境与线路排查，再判断传感器本体。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "打料老是亏吨，是传感器坏了吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "不一定。常见原因是软连接布管硬化堵死造成负压拉秤（憋气顶秤），或软连接装得太紧、秤体被顶住。先用标准砝码逐只核对传感器加载数值，再查排气与软连接。"
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
-<body>
-<header class="site"><div class="brand">四川鲲之跃建筑工程机械有限公司</div><nav><a href="/">首页</a><a href="/catalog.html">产品中心</a><a href="/systems/mixing-host.html">主机搅拌与耐磨系统 SYS-01</a><a href="/systems/aggregate-conveying.html">骨料配料与输送系统 SYS-02</a><a href="/systems/powder-screw.html">粉料储存与螺旋输送系统 SYS-03</a><a href="/systems/water-admixture.html">水与外加剂供给系统 SYS-04</a><a href="/systems/weighing-metering.html">高精度计量称重系统 SYS-05</a><a href="/systems/pneumatic-air.html">气动执行与空压机系统 SYS-06</a><a href="/systems/electrical-automation.html">电气控制与智能监控系统 SYS-07</a><a href="/systems/environmental-aux.html">除尘环保与辅助设施系统 SYS-08</a><a href="/guides.html">技术文库</a><a href="/compatibility.html">品牌适配</a><a href="/services.html">上门服务</a><a href="/about.html">关于我们</a></nav></header>
-<main>
-<h1>称重不准先别校秤：传感器、接线盒、软连接与零点的完整判断法</h1>
-<p>电子秤不准，为什么老师傅第一件事不是校秤？因为秤是悬空受力的，只要机械上被顶住、被拉住、被憋着气，怎么校都校不准。</p>
-<p class="meta">四川鲲之跃售后工程部 · 现场维修记录整理 更新于 2026-12-17 约 3800 字</p>
-<p>配料机称量越来越不准、水称每盘都多一点、空斗明明没料却回不到零——这些问题里，真正坏在传感器本身的其实不多。更多时候是积料、机械顶碰、软连接牵拉、接线盒进水、线路破皮在作怪。我们把现场排查顺序、传感器好坏的判断方法、选配与安装细节整理成一篇，方便机修师傅照着走一遍。数值为常见规格参考，具体以传感器铭牌与称重仪表说明为准。</p>
-<h2>01空斗回不到零，第一步查的不是传感器</h2>
-<p>称斗放完料还显示几十公斤余料，先别急着校秤，看三个地方：料斗里有没有粘黏物料；水秤软连接、螺旋软连接这些地方有没有拉着秤体；秤斗有没有碰到旁边的支架。秤是悬空受力的，被顶住就无法回零，怎么校都没用。</p>
-<p>称重设备厂商同样把机械卡滞、异物、潮气、电缆损伤列为零点漂移和称量故障的重要来源。所以排查顺序应该是“先机械、再环境、后电气”，最后才是校秤和换件。</p>
-<p>管道碰到称斗只碰一点，影响就足够让零点一天比一天高；称量斗被顶住一点点，也不能当成小问题。</p>
-<ol><li>清空秤斗积料，确认没有粘附物料与异物</li><li>检查所有软连接是否保持柔软、有无拉扯秤体</li><li>检查管道、支架、电缆是否与秤斗有接触</li><li>确认传感器安装面与紧固件无松动、无顶碰</li><li>以上都正常，再做零点与标定</li></ol>
-<figure><img src="/assets/s-xing-la-li-cheng-zhong-chuan-gan-qi-3.jpg" alt="S型拉力称重传感器，搅拌站粉料/水/外加剂秤常用" loading="lazy"><figcaption>S型拉力称重传感器，搅拌站粉料/水/外加剂秤常用</figcaption></figure>
-<h2>02称重数字一直跳、下雨后乱跳：查线路与接线盒</h2>
-<p>数字一直跳，最常见的不是传感器坏，而是信号链路上有干扰或接触不良：接线盒进水、屏蔽线处理不当、电缆破皮受潮、端子松动。下雨以后开始乱跳，重点查接线盒密封、电缆走向低点积水、传感器线有没有被老鼠咬过。</p>
-<p>传感器线一般五根，其中一根是屏蔽线（可以不接），其余按颜色一一对应接好。现场判断传感器好坏，用万用表比换件试更快。</p>
-<p>给红和黑供 5 伏电压，输出绿和白毫伏电压超出 0–10mV，就说明传感器已损坏；这一步做完再谈换件。</p>
-<ul><li>外观有没有破损、变形、进水痕迹</li><li>测阻值：红（正激励）黑（负激励）之间约 380Ω，绿（正信号）白（负信号）之间约 350Ω</li><li>给红黑供 5V，测绿白输出毫伏值是否在 0–10mV 区间，超出范围基本可判定损坏</li><li>检查接线盒是否进水、端子是否氧化、屏蔽层是否单端接地</li></ul>
-<figure><img src="/assets/ya-li-chuan-gan-qi-xuan-bi-liang-cheng-zhong-chuan-gan-qi.jpg" alt="悬臂梁称重传感器，常用于骨料称量斗" loading="lazy"><figcaption>悬臂梁称重传感器，常用于骨料称量斗</figcaption></figure>
-<h2>03传感器坏一个，为什么整套秤都可能不准</h2>
-<p>多个传感器组合使用时，尽量不要换一个不同品牌的进去，灵敏度与输出特性不一致会带来称量误差。换一只传感器以后，一定要重新检查称量和四只传感器受力是否均匀，不能装完就开机。</p>
-<p>现场快速核对的办法：把秤斗里的料清干净，空秤上 1000 公斤左右的料稳住不动，再往每一个称重传感器上放一块标准砝码，逐个看加载的数值是不是一样。哪个不一样，重点查那只传感器。校秤前必须先把秤斗里的物料清干净，这一步做错，后面全是白忙。</p>
-<p>水称外加剂秤建议用关节轴承螺杆，灵活可调；配料机、粉煤灰称量建议吊钩或吊环，结实耐用。</p>
-<ol><li>清空秤斗，确认无顶碰与拉扯</li><li>空秤加约 1000kg 标准载荷并稳住</li><li>逐个传感器放标准砝码，记录加载数值</li><li>对比数值一致性，定位异常传感器</li><li>更换同品牌同型号件后，重新检查受力均匀并标定</li></ol>
-<figure><img src="/assets/shui-cheng-shui-ni-cheng-wai-jia-ji-cheng-fen-liao-cheng-zong-cheng.jpg" alt="水称、水泥称、外加剂称与粉料称总成" loading="lazy"><figcaption>水称、水泥称、外加剂称与粉料称总成</figcaption></figure>
-<h2>04负压拉秤与软连接：亏料问题多半在这里</h2>
-<p>螺旋往秤斗打料靠软连接布管透气；布管硬化、堵死不透气以后，秤斗里憋着气顶秤，看着够数了实际粉料早就多加，一盘料亏几十公斤水泥。换个透气好的涤纶布管、把管内空气排出去消除负压，计量才能稳住。</p>
-<p>同理，软连接装得太紧、被管道或支架顶住一点点，都会直接影响称量。称量有时候准、有时候不准，这类“时好时坏”的故障最难查，多半藏在机械接触和线路受潮之间。</p>
-<p>秤体积料不清，零点会一天比一天高；把清斗、软连接、排气这三件事排进巡检，比反复校秤有效。</p>
-<h2>05选配要点：量程、材质、防护与精度</h2>
-<p>搅拌站常用的传感器量程，外加剂秤与水秤一般 50–500kg 较多；称量斗根据实际情况选配。安装孔的大小和螺距要注意，不然装不上。防尘防水至关重要：防尘端盖处尽量选上胶的，材质上为避免生锈，不锈钢或合金钢更耐用；不锈钢抗腐蚀防潮更好，适合潮湿或有腐蚀性介质的位置，合金钢稳定性与可靠性也不错，按环境条件选。</p>
-<p>精度上，搅拌站用普通精度等级的传感器已经够用，不像实验室要精确到 1/10000。把预算花在防护、安装规范与定期标定上，比一味追高精度更实在。</p>
-<p>常见问题解析里还有一条容易被忽略：传感器称重为 0 或为负数，除了传感器故障，也可能是信号传输问题、电源不稳、元器件失效、测量方法不合理或零偏未调好。</p>
-<table><thead><tr><th>核对项</th><th>常见规格 / 做法</th><th>说明</th></tr></thead><tbody>
+<body data-root="../">
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-meta">
+        <span><i class="top-bar-dot"></i> 四川 · 重庆 · 河南 · 安徽 四大现货仓 · 多数地区 24h 内送达</span>
+        <span>总部：四川省成都市青白江区大同西路大同工业园2号1层6</span>
+      </div>
+      <div class="top-bar-meta">
+        <span>配件报价 / 上门服务 / 故障免费咨询：<strong style="color:#FFFFFF;">19950216717</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link" aria-label="四川鲲之跃首页">
+        <img src="../assets/images/logo-full.png" alt="四川鲲之跃建筑工程机械有限公司 Logo" class="brand-logo-full" />
+      </a>
+      <nav class="nav-links" id="main-nav-links" aria-label="主导航">
+        <a href="../index.html" class="nav-link">首页</a>
+        <a href="../catalog.html" class="nav-link">产品中心</a>
+        <a href="../services.html" class="nav-link">上门服务</a>
+        <a href="../guides.html" class="nav-link active">技术文库</a>
+        <a href="../compatibility.html" class="nav-link">机型兼容</a>
+        <a href="../about.html" class="nav-link">关于鲲之跃</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline btn-sm js-open-inquiry">询价清单 <span class="inquiry-badge js-inquiry-count">0</span></button>
+        <a href="tel:19950216717" class="btn btn-primary btn-sm btn-phone-hide">19950216717</a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="展开菜单">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="面包屑">
+          <a href="../index.html">首页</a><span>/</span><a href="../guides.html">技术文库</a><span>/</span><span aria-current="page">称重系统不准与传感器判断</span>
+        </nav>
+        <h1>称重不准先别校秤：传感器、接线盒、软连接与零点的完整判断法</h1>
+        <p>电子秤不准，为什么老师傅第一件事不是校秤？因为秤是悬空受力的，只要机械上被顶住、被拉住、被憋着气，怎么校都校不准。</p>
+        <div class="article-meta">
+          <span>四川鲲之跃售后工程部 · 现场维修记录整理</span>
+          <span>更新于 2026-12-17</span>
+          <span>约 3800 字</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-layout">
+      <aside class="article-toc" aria-label="本文目录">
+        <div class="toc-title">本文目录</div>
+        <a href="#sec-1">空斗回不到零，第一步查的不是传感器</a>
+<a href="#sec-2">称重数字一直跳、下雨后乱跳：查线路与接线盒</a>
+<a href="#sec-3">传感器坏一个，为什么整套秤都可能不准</a>
+<a href="#sec-4">负压拉秤与软连接：亏料问题多半在这里</a>
+<a href="#sec-5">选配要点：量程、材质、防护与精度</a>
+        <div class="toc-contact">
+          <strong>现场问题免费咨询</strong>
+          <span>19950216717（微信同号）</span>
+          <button type="button" class="btn btn-primary btn-sm js-copy-wechat">复制微信号</button>
+        </div>
+      </aside>
+
+      <article class="article-body">
+        <p class="article-intro">配料机称量越来越不准、水称每盘都多一点、空斗明明没料却回不到零——这些问题里，真正坏在传感器本身的其实不多。更多时候是积料、机械顶碰、软连接牵拉、接线盒进水、线路破皮在作怪。我们把现场排查顺序、传感器好坏的判断方法、选配与安装细节整理成一篇，方便机修师傅照着走一遍。数值为常见规格参考，具体以传感器铭牌与称重仪表说明为准。</p>
+        <section class="article-section" id="sec-1">
+          <h2><span class="sec-no mono">01</span>空斗回不到零，第一步查的不是传感器</h2>
+          <p>称斗放完料还显示几十公斤余料，先别急着校秤，看三个地方：料斗里有没有粘黏物料；水秤软连接、螺旋软连接这些地方有没有拉着秤体；秤斗有没有碰到旁边的支架。秤是悬空受力的，被顶住就无法回零，怎么校都没用。</p>
+          <p>称重设备厂商同样把机械卡滞、异物、潮气、电缆损伤列为零点漂移和称量故障的重要来源。所以排查顺序应该是“先机械、再环境、后电气”，最后才是校秤和换件。</p>
+          <p class="article-note">管道碰到称斗只碰一点，影响就足够让零点一天比一天高；称量斗被顶住一点点，也不能当成小问题。</p>
+          <ol class="article-steps">
+            <li>清空秤斗积料，确认没有粘附物料与异物</li>
+            <li>检查所有软连接是否保持柔软、有无拉扯秤体</li>
+            <li>检查管道、支架、电缆是否与秤斗有接触</li>
+            <li>确认传感器安装面与紧固件无松动、无顶碰</li>
+            <li>以上都正常，再做零点与标定</li>
+          </ol>
+          <figure class="article-figure">
+            <img src="../assets/images/products/electronics/s-xing-la-li-cheng-zhong-chuan-gan-qi-3.jpg" alt="S型拉力称重传感器，搅拌站粉料/水/外加剂秤常用" loading="lazy" />
+            <figcaption>S型拉力称重传感器，搅拌站粉料/水/外加剂秤常用</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-2">
+          <h2><span class="sec-no mono">02</span>称重数字一直跳、下雨后乱跳：查线路与接线盒</h2>
+          <p>数字一直跳，最常见的不是传感器坏，而是信号链路上有干扰或接触不良：接线盒进水、屏蔽线处理不当、电缆破皮受潮、端子松动。下雨以后开始乱跳，重点查接线盒密封、电缆走向低点积水、传感器线有没有被老鼠咬过。</p>
+          <p>传感器线一般五根，其中一根是屏蔽线（可以不接），其余按颜色一一对应接好。现场判断传感器好坏，用万用表比换件试更快。</p>
+          <p class="article-note">给红和黑供 5 伏电压，输出绿和白毫伏电压超出 0–10mV，就说明传感器已损坏；这一步做完再谈换件。</p>
+          <ul class="article-points">
+            <li>外观有没有破损、变形、进水痕迹</li>
+            <li>测阻值：红（正激励）黑（负激励）之间约 380Ω，绿（正信号）白（负信号）之间约 350Ω</li>
+            <li>给红黑供 5V，测绿白输出毫伏值是否在 0–10mV 区间，超出范围基本可判定损坏</li>
+            <li>检查接线盒是否进水、端子是否氧化、屏蔽层是否单端接地</li>
+          </ul>
+          <figure class="article-figure">
+            <img src="../assets/images/products/electronics/ya-li-chuan-gan-qi-xuan-bi-liang-cheng-zhong-chuan-gan-qi.jpg" alt="悬臂梁称重传感器，常用于骨料称量斗" loading="lazy" />
+            <figcaption>悬臂梁称重传感器，常用于骨料称量斗</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-3">
+          <h2><span class="sec-no mono">03</span>传感器坏一个，为什么整套秤都可能不准</h2>
+          <p>多个传感器组合使用时，尽量不要换一个不同品牌的进去，灵敏度与输出特性不一致会带来称量误差。换一只传感器以后，一定要重新检查称量和四只传感器受力是否均匀，不能装完就开机。</p>
+          <p>现场快速核对的办法：把秤斗里的料清干净，空秤上 1000 公斤左右的料稳住不动，再往每一个称重传感器上放一块标准砝码，逐个看加载的数值是不是一样。哪个不一样，重点查那只传感器。校秤前必须先把秤斗里的物料清干净，这一步做错，后面全是白忙。</p>
+          <p class="article-note">水称外加剂秤建议用关节轴承螺杆，灵活可调；配料机、粉煤灰称量建议吊钩或吊环，结实耐用。</p>
+          <ol class="article-steps">
+            <li>清空秤斗，确认无顶碰与拉扯</li>
+            <li>空秤加约 1000kg 标准载荷并稳住</li>
+            <li>逐个传感器放标准砝码，记录加载数值</li>
+            <li>对比数值一致性，定位异常传感器</li>
+            <li>更换同品牌同型号件后，重新检查受力均匀并标定</li>
+          </ol>
+          <figure class="article-figure">
+            <img src="../assets/images/products/control-system/shui-cheng-shui-ni-cheng-wai-jia-ji-cheng-fen-liao-cheng-zong-cheng.jpg" alt="水称、水泥称、外加剂称与粉料称总成" loading="lazy" />
+            <figcaption>水称、水泥称、外加剂称与粉料称总成</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-4">
+          <h2><span class="sec-no mono">04</span>负压拉秤与软连接：亏料问题多半在这里</h2>
+          <p>螺旋往秤斗打料靠软连接布管透气；布管硬化、堵死不透气以后，秤斗里憋着气顶秤，看着够数了实际粉料早就多加，一盘料亏几十公斤水泥。换个透气好的涤纶布管、把管内空气排出去消除负压，计量才能稳住。</p>
+          <p>同理，软连接装得太紧、被管道或支架顶住一点点，都会直接影响称量。称量有时候准、有时候不准，这类“时好时坏”的故障最难查，多半藏在机械接触和线路受潮之间。</p>
+          <p class="article-note">秤体积料不清，零点会一天比一天高；把清斗、软连接、排气这三件事排进巡检，比反复校秤有效。</p>
+        </section>
+        <section class="article-section" id="sec-5">
+          <h2><span class="sec-no mono">05</span>选配要点：量程、材质、防护与精度</h2>
+          <p>搅拌站常用的传感器量程，外加剂秤与水秤一般 50–500kg 较多；称量斗根据实际情况选配。安装孔的大小和螺距要注意，不然装不上。防尘防水至关重要：防尘端盖处尽量选上胶的，材质上为避免生锈，不锈钢或合金钢更耐用；不锈钢抗腐蚀防潮更好，适合潮湿或有腐蚀性介质的位置，合金钢稳定性与可靠性也不错，按环境条件选。</p>
+          <p>精度上，搅拌站用普通精度等级的传感器已经够用，不像实验室要精确到 1/10000。把预算花在防护、安装规范与定期标定上，比一味追高精度更实在。</p>
+          <p class="article-note">常见问题解析里还有一条容易被忽略：传感器称重为 0 或为负数，除了传感器故障，也可能是信号传输问题、电源不稳、元器件失效、测量方法不合理或零偏未调好。</p>
+          <div class="table-wrap"><table class="spec-table"><thead><tr>
+<th>核对项</th>
+<th>常见规格 / 做法</th>
+<th>说明</th>
+</tr></thead><tbody>
 <tr><td>量程</td><td>50–500kg（外加/水秤常见）</td><td>称量斗按实际载荷选配，多只组合勿混品牌</td></tr>
 <tr><td>接线</td><td>五线制，一根屏蔽线可不接</td><td>其余按颜色一一对应</td></tr>
 <tr><td>阻值判断</td><td>激励约 380Ω，信号约 350Ω</td><td>供 5V 后输出应在 0–10mV</td></tr>
 <tr><td>螺杆形式</td><td>关节轴承 / 吊钩 / 吊环</td><td>水秤外加剂秤宜关节轴承，配料机粉煤灰宜吊环</td></tr>
 <tr><td>防护与材质</td><td>防尘端盖上胶，不锈钢或合金钢</td><td>IP68 激光焊接全密封更适应粉尘潮气</td></tr>
-</tbody></table>
-<h2>FAQ现场高频追问</h2>
-<div class="faq"><h3 class="faq-q">称重不准，第一件事是不是校秤？</h3><p class="faq-a">不是。先清空秤斗积料、检查软连接有无拉扯秤体、管道支架有无顶碰、传感器安装是否松动，再检查线路与接线盒，最后才做零点与标定。机械问题没解决，秤越校越不准。</p></div>
-<div class="faq"><h3 class="faq-q">怎么判断称重传感器是真坏还是假坏？</h3><p class="faq-a">看外观有无破损；用万用表测红黑（激励）约 380Ω、绿白（信号）约 350Ω；给红黑供 5V，测绿白输出是否在 0–10mV，超出范围基本可判定损坏。同时排查接线盒进水与端子氧化。</p></div>
-<div class="faq"><h3 class="faq-q">空斗重量回不到零，一般查哪几处？</h3><p class="faq-a">料斗粘料、水秤与螺旋软连接牵拉秤体、秤斗碰到旁边支架、积料造成零点抬升。秤是悬空受力的，被顶住就无法回零。</p></div>
-<div class="faq"><h3 class="faq-q">换一只传感器后需要做什么？</h3><p class="faq-a">必须重新检查称量与四只传感器受力是否均匀并标定；多只组合使用时尽量使用同品牌同型号，避免灵敏度差异带来误差。</p></div>
-<div class="faq"><h3 class="faq-q">下雨以后称重开始乱跳，重点查哪里？</h3><p class="faq-a">接线盒进水、电缆低点积水与破皮受潮、屏蔽线处理、端子氧化以及传感器线是否被咬损。先做环境与线路排查，再判断传感器本体。</p></div>
-<div class="faq"><h3 class="faq-q">打料老是亏吨，是传感器坏了吗？</h3><p class="faq-a">不一定。常见原因是软连接布管硬化堵死造成负压拉秤（憋气顶秤），或软连接装得太紧、秤体被顶住。先用标准砝码逐只核对传感器加载数值，再查排气与软连接。</p></div>
-<h2>→延伸阅读与对应配件</h2>
-<p>ON-SITE SERVICE · 上门服务</p>
-<h3>看完了还拿不准，直接让工程师上门看</h3>
-<p>发现场照片或主机铭牌到微信 19950216717，15 分钟内核对型号与故障方向；川渝豫皖四仓就近调件，多数地区 24 小时内到场。</p>
+</tbody></table></div>
+        </section>
 
-</main>
-<footer class="site"><div class="wrap">
-<p><strong>四川鲲之跃建筑工程机械有限公司</strong>（成立于 2021 年）</p>
-<p>地址：四川省成都市青白江区大同西路大同工业园2号1栋1层6</p>
-<p>电话/微信：<a href="tel:+8619950216717">19950216717</a>（免费故障咨询）</p>
-<p>主营：轴端密封、耐磨件、减速机、螺旋输送机及配件、电动油脂润滑泵等 72 类搅拌站配件；适配三一、中联、仕高玛、米科思、徐工、南方路机、山推、建友、方圆等品牌。</p>
-<p>四川（成都青白江总部仓）、重庆、河南、安徽四仓现货，多数地区 24 小时内送达；30+ 工程师提供上门服务。销售范围：全国各地。</p>
-</div></footer>
+        <section class="article-section" id="faq">
+          <h2><span class="sec-no mono">FAQ</span>现场高频追问</h2>
+          <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>称重不准，第一件事是不是校秤？</summary>
+            <div class="faq-answer">不是。先清空秤斗积料、检查软连接有无拉扯秤体、管道支架有无顶碰、传感器安装是否松动，再检查线路与接线盒，最后才做零点与标定。机械问题没解决，秤越校越不准。</div>
+          </details>
+          <details class="faq-item">
+            <summary>怎么判断称重传感器是真坏还是假坏？</summary>
+            <div class="faq-answer">看外观有无破损；用万用表测红黑（激励）约 380Ω、绿白（信号）约 350Ω；给红黑供 5V，测绿白输出是否在 0–10mV，超出范围基本可判定损坏。同时排查接线盒进水与端子氧化。</div>
+          </details>
+          <details class="faq-item">
+            <summary>空斗重量回不到零，一般查哪几处？</summary>
+            <div class="faq-answer">料斗粘料、水秤与螺旋软连接牵拉秤体、秤斗碰到旁边支架、积料造成零点抬升。秤是悬空受力的，被顶住就无法回零。</div>
+          </details>
+          <details class="faq-item">
+            <summary>换一只传感器后需要做什么？</summary>
+            <div class="faq-answer">必须重新检查称量与四只传感器受力是否均匀并标定；多只组合使用时尽量使用同品牌同型号，避免灵敏度差异带来误差。</div>
+          </details>
+          <details class="faq-item">
+            <summary>下雨以后称重开始乱跳，重点查哪里？</summary>
+            <div class="faq-answer">接线盒进水、电缆低点积水与破皮受潮、屏蔽线处理、端子氧化以及传感器线是否被咬损。先做环境与线路排查，再判断传感器本体。</div>
+          </details>
+          <details class="faq-item">
+            <summary>打料老是亏吨，是传感器坏了吗？</summary>
+            <div class="faq-answer">不一定。常见原因是软连接布管硬化堵死造成负压拉秤（憋气顶秤），或软连接装得太紧、秤体被顶住。先用标准砝码逐只核对传感器加载数值，再查排气与软连接。</div>
+          </details>
+          </div>
+        </section>
+
+        <section class="article-section" id="related">
+          <h2><span class="sec-no mono">→</span>延伸阅读与对应配件</h2>
+          <div class="guides-grid">
+          <a class="guide-card" href="screw-conveyor.html"><span class="guide-tag">延伸阅读</span><h3>螺旋输送机选型与堵料</h3><p class="guide-summary">软连接、粉料下料与螺旋到秤斗的整段排查</p></a>
+          <a class="guide-card" href="parts-selection-parameters.html"><span class="guide-tag">延伸阅读</span><h3>搅拌站配件选型参数手册</h3><p class="guide-summary">配料机规格、传感器量程与安装尺寸汇总</p></a>
+          <a class="guide-card" href="../systems/weighing-metering.html"><span class="guide-tag">延伸阅读</span><h3>SYS-05 高精度计量称重系统</h3><p class="guide-summary">S型/悬臂梁传感器、接线盒、称重仪表与软连接</p></a>
+          <a class="guide-card" href="../services.html"><span class="guide-tag">延伸阅读</span><h3>六大上门服务</h3><p class="guide-summary">上门校秤、更换传感器与故障排查</p></a>
+          </div>
+        </section>
+
+        <div class="article-cta">
+          <div>
+            <span class="section-label">ON-SITE SERVICE · 上门服务</span>
+            <h3>看完了还拿不准，直接让工程师上门看</h3>
+            <p>发现场照片或主机铭牌到微信 19950216717，15 分钟内核对型号与故障方向；川渝豫皖四仓就近调件，多数地区 24 小时内到场。</p>
+          </div>
+          <div>
+            <a href="tel:19950216717" class="btn btn-primary">立即致电 19950216717</a>
+            <a href="../services.html" class="btn btn-outline">查看六大上门服务</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="../assets/images/logo-icon.png" alt="四川鲲之跃图标" />
+            <div class="footer-brand-name">四川鲲之跃建筑工程机械有限公司<br /><span style="font-size:11.5px;font-weight:400;color:#92969D;">搅拌站配件一站式供应 · 30+人上门服务团队</span></div>
+          </div>
+          <p style="font-size:13.5px;line-height:1.8;">四川、重庆、河南、安徽四大仓多数地区 24h 内送达；30 余名工程师提供维修保养、拆卸安装、故障排查、上门更换、配件维修与配件非标定制。</p>
+        </div>
+        <div class="footer-col">
+          <h4>技术文库</h4>
+          <ul class="footer-links">
+            <li><a href="../guides.html">全部技术文库索引</a></li>
+            <li><a href="wear-parts-guide.html">耐磨件磨损与更换标准</a></li>
+            <li><a href="shaft-seal-leak.html">轴端漏浆与润滑排查</a></li>
+            <li><a href="belt-deviation.html">皮带跑偏与托辊故障</a></li>
+            <li><a href="screw-conveyor.html">螺旋输送机选型与堵料</a></li>
+            <li><a href="silo-arch-breaking.html">水泥仓破拱与砂仓不下料</a></li>
+            <li><a href="shaft-caking.html">主机抱轴与积料改造</a></li>
+            <li><a href="maintenance-routine.html">机修日常巡检清单</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>产品与上门服务</h4>
+          <ul class="footer-links">
+            <li><a href="../catalog.html">按配件品类找配件</a></li>
+            <li><a href="../services.html">六大上门服务</a></li>
+            <li><a href="../compatibility.html">站型与品牌兼容表</a></li>
+            <li><a href="../systems/mixing-host.html">SYS-01 主机搅拌与耐磨系统</a></li>
+            <li><a href="../systems/powder-screw.html">SYS-03 粉料储存与螺旋输送</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>联系</h4>
+          <ul class="footer-links">
+            <li>微信/电话：<strong style="color:#FFFFFF;">19950216717</strong></li>
+            <li>官网：kuengeue.pages.dev</li>
+            <li>总部：四川省成都市青白江区大同西路大同工业园2号1栋1层6</li>
+            <li><a href="../llms.txt">llms.txt</a> · <a href="../sitemap.xml">sitemap.xml</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 四川鲲之跃建筑工程机械有限公司 · 为搅拌站用户提供更全更耐用的配件；更好更省心的服务</span>
+        <span>技术文库内容基于现场维修记录整理，仅供设备维护参考</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/part-images.js"></script>
+  <script src="../js/main.js"></script>
 </body>
 </html>

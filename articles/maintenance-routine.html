@@ -1,93 +1,376 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>搅拌站机修每天该做什么：一份能贴到墙上的巡检清单 | 搅拌站技术文库 · 四川鲲之跃</title>
-<meta name="description" content="打黄油、储气罐排水、清理除尘器与安全阀积料、生产线巡查——本文把机修日常工作按主机、气路、粉料、输送、电控五条线整理成可执行的巡检清单，并标注每项的检查要点与周期。">
-<link rel="canonical" href="https://kuengeue.pages.dev/articles/maintenance-routine">
-<link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "如何提高耐磨件使用寿命？", "acceptedAnswer": {"@type": "Answer", "text": "选择合适的耐磨材料：根据工作条件和耐磨要求，选择具有优异耐磨性能的材料；正确使用和保养：按照使用说明书进行操作，避免超载、超速、超温等不当使用，同时定期进行保养和维护，及时更换磨损件或修复损坏部分。发现异常情况及时检查并采取相应措施，防止因故障导致的不必要磨损。"}}, {"@type": "Question", "name": "这些配件怎么确认能装得上？", "acceptedAnswer": {"@type": "Answer", "text": "提供主机或搅拌站品牌型号、原配件照片与关键孔距/尺寸实测值，或主机铭牌照片，技术工程师按图纸与实物尺寸核对后出清单。"}}, {"@type": "Question", "name": "现场排查应该按什么顺序走？", "acceptedAnswer": {"@type": "Answer", "text": "先机械、后电气、再标定；先看现象与安装贴合，再测阻值、压力等参数，最后才做标定或换件，顺序反了容易白忙半天。"}}, {"@type": "Question", "name": "四川鲲之跃能提供上门处理吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。售后部 30 余名工程师提供维修保养、拆卸安装、故障排查、上门更换、配件维修与配件非标定制，川渝豫皖四仓就近调件，多数地区 24 小时内到场。"}}]}</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>搅拌站机修每天该做什么：一份能贴到墙上的巡检清单 | 搅拌站技术文库 · 四川鲲之跃</title>
+  <meta name="description" content="打黄油、储气罐排水、清理除尘器与安全阀积料、生产线巡查——本文把机修日常工作按主机、气路、粉料、输送、电控五条线整理成可执行的巡检清单，并标注每项的检查要点与周期。" />
+  <meta name="keywords" content="搅拌站机修,巡检表,日常保养,主机打黄油,储气罐排水,除尘器清理,安全阀,皮带跑偏,托辊检查,设备油位" />
+  <link rel="canonical" href="https://kuengeue.pages.dev/articles/maintenance-routine.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="四川鲲之跃建筑工程机械有限公司" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="搅拌站机修每天该做什么：一份能贴到墙上的巡检清单 | 搅拌站技术文库 · 四川鲲之跃" />
+  <meta property="og:description" content="打黄油、储气罐排水、清理除尘器与安全阀积料、生产线巡查——本文把机修日常工作按主机、气路、粉料、输送、电控五条线整理成可执行的巡检清单，并标注每项的检查要点与周期。" />
+  <meta property="og:url" content="https://kuengeue.pages.dev/articles/maintenance-routine.html" />
+  <meta property="og:image" content="https://kuengeue.pages.dev/assets/images/products/mixing-host/san-yi-zhou-duan-mi-feng.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="搅拌站机修每天该做什么：一份能贴到墙上的巡检清单 | 搅拌站技术文库 · 四川鲲之跃" />
+  <meta name="twitter:description" content="打黄油、储气罐排水、清理除尘器与安全阀积料、生产线巡查——本文把机修日常工作按主机、气路、粉料、输送、电控五条线整理成可执行的巡检清单，并标注每项的检查要点与周期。" />
+  <meta name="twitter:image" content="https://kuengeue.pages.dev/assets/images/products/mixing-host/san-yi-zhou-duan-mi-feng.jpg" />
+  <link rel="icon" type="image/png" href="../assets/images/logo-icon.png" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/article.css" />
+  <link rel="stylesheet" href="../css/dark-theme.css" />
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://kuengeue.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "技术文库",
+     "item": "https://kuengeue.pages.dev/guides.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "搅拌站机修每天该做什么：一份能贴到墙上的巡检清单",
+     "item": "https://kuengeue.pages.dev/articles/maintenance-routine.html"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://kuengeue.pages.dev/articles/maintenance-routine.html#article",
+   "headline": "搅拌站机修每天该做什么：一份能贴到墙上的巡检清单",
+   "description": "打黄油、储气罐排水、清理除尘器与安全阀积料、生产线巡查——本文把机修日常工作按主机、气路、粉料、输送、电控五条线整理成可执行的巡检清单，并标注每项的检查要点与周期。",
+   "inLanguage": "zh-CN",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17",
+   "author": {
+    "@type": "Organization",
+    "name": "四川鲲之跃建筑工程机械有限公司售后工程部"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "四川鲲之跃建筑工程机械有限公司",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://kuengeue.pages.dev/assets/images/logo-full.png"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://kuengeue.pages.dev/articles/maintenance-routine.html"
+   },
+   "about": [
+    "搅拌站日常维护",
+    "机修巡检",
+    "保养周期"
+   ],
+   "keywords": "搅拌站机修,巡检表,日常保养,主机打黄油,储气罐排水,除尘器清理,安全阀,皮带跑偏,托辊检查,设备油位"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "如何提高耐磨件使用寿命？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "选择合适的耐磨材料：根据工作条件和耐磨要求，选择具有优异耐磨性能的材料；正确使用和保养：按照使用说明书进行操作，避免超载、超速、超温等不当使用，同时定期进行保养和维护，及时更换磨损件或修复损坏部分。发现异常情况及时检查并采取相应措施，防止因故障导致的不必要磨损。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "这些配件怎么确认能装得上？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "提供主机或搅拌站品牌型号、原配件照片与关键孔距/尺寸实测值，或主机铭牌照片，技术工程师按图纸与实物尺寸核对后出清单。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "现场排查应该按什么顺序走？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "先机械、后电气、再标定；先看现象与安装贴合，再测阻值、压力等参数，最后才做标定或换件，顺序反了容易白忙半天。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "四川鲲之跃能提供上门处理吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "可以。售后部 30 余名工程师提供维修保养、拆卸安装、故障排查、上门更换、配件维修与配件非标定制，川渝豫皖四仓就近调件，多数地区 24 小时内到场。"
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
-<body>
-<header class="site"><div class="brand">四川鲲之跃建筑工程机械有限公司</div><nav><a href="/">首页</a><a href="/catalog.html">产品中心</a><a href="/systems/mixing-host.html">主机搅拌与耐磨系统 SYS-01</a><a href="/systems/aggregate-conveying.html">骨料配料与输送系统 SYS-02</a><a href="/systems/powder-screw.html">粉料储存与螺旋输送系统 SYS-03</a><a href="/systems/water-admixture.html">水与外加剂供给系统 SYS-04</a><a href="/systems/weighing-metering.html">高精度计量称重系统 SYS-05</a><a href="/systems/pneumatic-air.html">气动执行与空压机系统 SYS-06</a><a href="/systems/electrical-automation.html">电气控制与智能监控系统 SYS-07</a><a href="/systems/environmental-aux.html">除尘环保与辅助设施系统 SYS-08</a><a href="/guides.html">技术文库</a><a href="/compatibility.html">品牌适配</a><a href="/services.html">上门服务</a><a href="/about.html">关于我们</a></nav></header>
-<main>
-<h1>搅拌站机修每天该做什么：一份能贴到墙上的巡检清单</h1>
-<p>很多年度大检修要处理的问题，其实都是日常巡检漏掉的小信号积累出来的：储气罐没排水、除尘器积料、托辊卡了还在转、油位低了没人补。这篇把机修日常工作按五条线整理，每项给可核对的动作与要点，能直接打印带到站里。</p>
-<h2>01主机线：黄油、电机与减速机</h2>
-<p>搅拌站的机修每天都要做哪些工作？其实不只是设备坏了才去维修，日常巡检也很重要。首先要给主机打黄油，检查电机和减速机的运行情况；接下来给储气罐排水，检查气控设备有没有异常；然后清理除尘器和安全阀上的积料；最后还要把整条生产线巡查一遍，看看设备油位正不正常，皮带有没有跑偏，托辊有没有损坏。平时这些细节做到位了，很多故障就能提前发现，生产也能少出问题</p>
-<p>搅拌站的机修都得做哪些工作呢，首先要给主机打黄油，并检查电机和减速机，接下来得去给储气罐排水</p>
-<p>搅拌机空机能转，一上料就跳闸，到底问题出在哪？重点讲过载、抱轴积料、叶片间隙异常、轴承/减速机阻力、电机电流</p>
-<p>轴端漏浆多数不是密封件坏，而是养护不到位——油嘴堵塞、混用劣质黄油、只换油封不换总成。</p>
-<ul>
-<li>给主机打黄油，并检查电机和减速机</li>
-<li>检查集中润滑泵低液位与过压报警，确认 4 个轴头均匀出油</li>
-<li>记录主机电流、油位与异响，与配方、装料量一起留基准</li>
-<li>减速机首保 500h 换齿轮油，之后每 2000h</li>
-</ul>
-<figure><img src="/assets/run-hua-you.jpg" alt="run hua you" loading="lazy"><figcaption>run hua you</figcaption></figure>
-<h2>02气路线：储气罐排水与气控设备</h2>
-<p>搅拌站气路保养四大点，机修必看，一空压机位置查油位，定期更换三滤一油，二气源三联件和储气罐要记得按时排水，三检查气源管路接头有没有漏气，听声音就能判断，四观察气缸和电磁阀有无漏气阀卡问题，还碰到过搅拌站哪些问题，欢迎讨论</p>
-<p>搅拌站气路保养，这四个地方机修一定要定期检查。第一，空压机要看油位，按照要求定期更换三滤一油。第二，气源三联件和储气罐要记得按时排水，避免积水影响气路。第三，检查气源管路和接头有没有漏气，有时候听声音就能发现异常。第四，检查气缸和电磁阀，看看有没有漏气、阀芯卡滞等问题。平时这些地方多检查，气路运行才更稳定。你们站里还遇到过哪些气路问题？欢迎评论区讨论</p>
-<p>搅拌站的机修都得做哪些工作呢，首先要给主机打黄油，并检查电机和减速机，接下来得去给储气罐排水</p>
-<p>压缩空气洁净干燥度决定了大部分气动元件寿命。</p>
-<ul>
-<li>储气罐排水，检查气控设备的异常</li>
-<li>主气路压力维持 0.55–0.75MPa，低于 0.45MPa 执行器扭矩下降</li>
-<li>气源三联件滤芯每 6 个月清洁或更换</li>
-<li>空压机三滤一油每 2000h 标准维保，安全阀每年校验一次</li>
-</ul>
-<h2>03粉料线：除尘器、安全阀与料位</h2>
-<p>检查气控设备的异常，再来清理除尘器和安全阀上的积料，最后进行生产线巡查，比如设备油位，皮带跑偏，托辊损坏等等一些细节，巡检做得好，故障发得少</p>
-<p>空斗明明没料，为什么重量回不到零？实际应查积料、机械顶碰、软连接/线路牵拉、传感器安装和零点。称重设备厂商也明确将机械卡滞、异物、潮气、电缆损伤等列为零点和漂移故障的重要来源。瑞克湖称重系统</p>
-<p>搅拌站的机修每天都要做哪些工作？其实不只是设备坏了才去维修，日常巡检也很重要。首先要给主机打黄油，检查电机和减速机的运行情况；接下来给储气罐排水，检查气控设备有没有异常；然后清理除尘器和安全阀上的积料；最后还要把整条生产线巡查一遍，看看设备油位正不正常，皮带有没有跑偏，托辊有没有损坏。平时这些细节做到位了，很多故障就能提前发现，生产也能少出问题</p>
-<p>滤芯 6–12 个月更换，切忌受潮结块。</p>
-<ul>
-<li>清理除尘器和安全阀上的积料</li>
-<li>每季度人工拨动压力安全阀配重盘防止水泥结壳卡死</li>
-<li>打灰前确认仓顶脉冲除尘器风机及反吹正常</li>
-<li>检查粉料称量软连接是否发硬、堵死不透气</li>
-</ul>
-<figure><img src="/assets/mai-chong-chu-chen-qi.jpg" alt="mai chong chu chen qi" loading="lazy"><figcaption>mai chong chu chen qi</figcaption></figure>
-<h2>04输送线：皮带跑偏、托辊与清扫器</h2>
-<p>检查气控设备的异常，再来清理除尘器和安全阀上的积料，最后进行生产线巡查，比如设备油位，皮带跑偏，托辊损坏等等一些细节，巡检做得好，故障发得少</p>
-<p>皮带跑偏。首先记住口诀，跑紧不跑松，跑高不跑低，跑前不跑后。皮带往哪边跑，哪边就是紧侧。处理就一句话，松紧边调对侧。现场操作按三步走，一调托辊，把跑偏侧托辊沿皮带，运行方向前移2到4度，叫立轴法。调完空载试转，看回中情况再微调，别一步到位。2调滚筒，头尾滚筒不平行时，用顶丝微调跑偏侧滚筒端部，边调边观察。3查落料，落料点必须居中，导料槽不正，单侧偏载，你托辊调的再准也是白调。这条视频</p>
-<p>今天说说皮带跑偏怎么处理。先记住这几个口诀：跑紧不跑松，跑高不跑低，跑前不跑后。皮带往哪边跑，通常就要重点检查哪边的受力情况。现场处理分三步。第一步，调托辊。根据跑偏方向调整托辊位置，让跑偏侧托辊沿皮带运行方向前移2到4度，也就是常说的立轴法。调完先空载试转，观察皮带有没有回中，再慢慢微调，不要一次调得太多。第二步，检查滚筒。头尾滚筒不平行，就用顶丝微调跑偏侧的滚筒端部，边调边观察。第三步，检查落料点。物料必须尽量落在皮带中间，如果导料槽歪了，物料长期偏向一侧，前面托辊调得再准也容易白费功夫。这条建议先收藏，现场用得上</p>
-<p>跑偏口诀：跑紧不跑松，跑高不跑低，跑前不跑后。</p>
-<ul>
-<li>生产线巡查看设备油位、皮带跑偏、托辊损坏等细节</li>
-<li>托辊磨损卡滞就换，别带病运转加速皮带老化</li>
-<li>清扫器刮板是否偏磨、弹簧张紧是否衰减</li>
-<li>落料点是否居中，导料槽有无单侧偏载</li>
-</ul>
-<h2>05电控线与记录</h2>
-<p>螺旋输送机。运行过程突然跳闸，别急着拆机器，先到控制室检查电路，看接触器电压是否存在缺相问题，螺旋减速机电机的电阻是否平衡。再进行机械排查，尝试反转螺旋机，判断里面是否存在卡料情况，再接回正转。检查吊轴和尾端轴承缺油磨损或脱落，螺旋负载超重跳闸，还可以打开检修口，看螺旋叶片磨损程度。要是和管壁间隙超过一公分，要及时更换，同时如果粉料潮湿的话，也会导致负载加大</p>
-<p>主机要卸料了，门就是打不开，快速分步排查。一先排除机械方面的问题，比如卸料门缝有积料卡死，门板变形，门转轴销轴磨损缺油。二再检查液压系统，是不是油缸内泄没力，还是液压站缺油或压力不够，节流阀堵塞，换向阀阀芯卡死。三最后查电路，接近开关糊死失灵，PLC程序等。可尝试利用液压站手摇杆强制开门，防止物料固化闷机</p>
-<p>今天说说螺旋输送机运行时突然跳闸，该从哪里查。先别急着拆机器，分电路和机械两部分排查。先到控制室检查电路，看看接触器、电源有没有缺相，再测一下螺旋减速机电机的电阻是否平衡。电路没问题，再检查机械部分，可以尝试反转螺旋机，判断内部是不是有卡料，再恢复正转。接着检查吊轴和尾端轴承，有没有缺油、磨损或者脱落。还要注意是不是螺旋负载太大导致跳闸，打开检修口看看螺旋叶片的磨损情况，如果叶片与管壁的间隙已经超过一公分，就要及时更换。另外，粉料受潮结块，也可能让螺旋运行阻力增大</p>
-<p>巡检不是打勾，是把异常变成可追溯的记录。</p>
-<ul>
-<li>检查接触器触点、接近/行程开关与急停按钮</li>
-<li>确认卸料门限位、提升斗极限位信号正常</li>
-<li>声光报警与料位联锁功能点检</li>
-<li>把巡检结果记成表，异常项闭环到人或到上门服务</li>
-</ul>
-<h2>FAQ现场高频追问</h2>
-<div class="faq"><h3 class="faq-q">如何提高耐磨件使用寿命？</h3><p class="faq-a">选择合适的耐磨材料：根据工作条件和耐磨要求，选择具有优异耐磨性能的材料；正确使用和保养：按照使用说明书进行操作，避免超载、超速、超温等不当使用，同时定期进行保养和维护，及时更换磨损件或修复损坏部分。发现异常情况及时检查并采取相应措施，防止因故障导致的不必要磨损。</p></div>
-<div class="faq"><h3 class="faq-q">这些配件怎么确认能装得上？</h3><p class="faq-a">提供主机或搅拌站品牌型号、原配件照片与关键孔距/尺寸实测值，或主机铭牌照片，技术工程师按图纸与实物尺寸核对后出清单。</p></div>
-<div class="faq"><h3 class="faq-q">现场排查应该按什么顺序走？</h3><p class="faq-a">先机械、后电气、再标定；先看现象与安装贴合，再测阻值、压力等参数，最后才做标定或换件，顺序反了容易白忙半天。</p></div>
-<div class="faq"><h3 class="faq-q">四川鲲之跃能提供上门处理吗？</h3><p class="faq-a">可以。售后部 30 余名工程师提供维修保养、拆卸安装、故障排查、上门更换、配件维修与配件非标定制，川渝豫皖四仓就近调件，多数地区 24 小时内到场。</p></div>
-<h2>→延伸阅读与对应配件</h2>
-<p>ON-SITE SERVICE · 上门服务</p>
-<h3>看完了还拿不准，直接让工程师上门看</h3>
-<p>发现场照片或主机铭牌到微信 19950216717，15 分钟内核对型号与故障方向；川渝豫皖四仓就近调件，多数地区 24 小时内到场。</p>
+<body data-root="../">
 
-</main>
-<footer class="site"><div class="wrap">
-<p><strong>四川鲲之跃建筑工程机械有限公司</strong>（成立于 2021 年）</p>
-<p>地址：四川省成都市青白江区大同西路大同工业园2号1栋1层6</p>
-<p>电话/微信：<a href="tel:+8619950216717">19950216717</a>（免费故障咨询）</p>
-<p>主营：轴端密封、耐磨件、减速机、螺旋输送机及配件、电动油脂润滑泵等 72 类搅拌站配件；适配三一、中联、仕高玛、米科思、徐工、南方路机、山推、建友、方圆等品牌。</p>
-<p>四川（成都青白江总部仓）、重庆、河南、安徽四仓现货，多数地区 24 小时内送达；30+ 工程师提供上门服务。销售范围：全国各地。</p>
-</div></footer>
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-meta">
+        <span><i class="top-bar-dot"></i> 四川 · 重庆 · 河南 · 安徽 四大现货仓 · 多数地区 24h 内送达</span>
+        <span>总部：四川省成都市青白江区大同西路大同工业园2号1层6</span>
+      </div>
+      <div class="top-bar-meta">
+        <span>配件报价 / 上门服务 / 故障免费咨询：<strong style="color:#FFFFFF;">19950216717</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link" aria-label="四川鲲之跃首页">
+        <img src="../assets/images/logo-full.png" alt="四川鲲之跃建筑工程机械有限公司 Logo" class="brand-logo-full" />
+      </a>
+      <nav class="nav-links" id="main-nav-links" aria-label="主导航">
+        <a href="../index.html" class="nav-link">首页</a>
+        <a href="../catalog.html" class="nav-link">产品中心</a>
+        <a href="../services.html" class="nav-link">上门服务</a>
+        <a href="../guides.html" class="nav-link active">技术文库</a>
+        <a href="../compatibility.html" class="nav-link">机型兼容</a>
+        <a href="../about.html" class="nav-link">关于鲲之跃</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline btn-sm js-open-inquiry">询价清单 <span class="inquiry-badge js-inquiry-count">0</span></button>
+        <a href="tel:19950216717" class="btn btn-primary btn-sm btn-phone-hide">19950216717</a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="展开菜单">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="面包屑">
+          <a href="../index.html">首页</a><span>/</span><a href="../guides.html">技术文库</a><span>/</span><span aria-current="page">搅拌站机修日常巡检</span>
+        </nav>
+        <h1>搅拌站机修每天该做什么：一份能贴到墙上的巡检清单</h1>
+        <p>巡检做得好，故障发得少。把每天该看的点写成清单，比靠老师傅记性可靠。</p>
+        <div class="article-meta">
+          <span>四川鲲之跃售后工程部 · 现场维修记录整理</span>
+          <span>更新于 2026-12-17</span>
+          <span>约 3737 字</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-layout">
+      <aside class="article-toc" aria-label="本文目录">
+        <div class="toc-title">本文目录</div>
+        <a href="#sec-1">主机线：黄油、电机与减速机</a>
+<a href="#sec-2">气路线：储气罐排水与气控设备</a>
+<a href="#sec-3">粉料线：除尘器、安全阀与料位</a>
+<a href="#sec-4">输送线：皮带跑偏、托辊与清扫器</a>
+<a href="#sec-5">电控线与记录</a>
+        <div class="toc-contact">
+          <strong>现场问题免费咨询</strong>
+          <span>19950216717（微信同号）</span>
+          <button type="button" class="btn btn-primary btn-sm js-copy-wechat">复制微信号</button>
+        </div>
+      </aside>
+
+      <article class="article-body">
+        <p class="article-intro">很多年度大检修要处理的问题，其实都是日常巡检漏掉的小信号积累出来的：储气罐没排水、除尘器积料、托辊卡了还在转、油位低了没人补。这篇把机修日常工作按五条线整理，每项给可核对的动作与要点，能直接打印带到站里。</p>
+        <section class="article-section" id="sec-1">
+          <h2><span class="sec-no mono">01</span>主机线：黄油、电机与减速机</h2>
+          <p>搅拌站的机修每天都要做哪些工作？其实不只是设备坏了才去维修，日常巡检也很重要。首先要给主机打黄油，检查电机和减速机的运行情况；接下来给储气罐排水，检查气控设备有没有异常；然后清理除尘器和安全阀上的积料；最后还要把整条生产线巡查一遍，看看设备油位正不正常，皮带有没有跑偏，托辊有没有损坏。平时这些细节做到位了，很多故障就能提前发现，生产也能少出问题</p>
+          <p>搅拌站的机修都得做哪些工作呢，首先要给主机打黄油，并检查电机和减速机，接下来得去给储气罐排水</p>
+          <p>搅拌机空机能转，一上料就跳闸，到底问题出在哪？重点讲过载、抱轴积料、叶片间隙异常、轴承/减速机阻力、电机电流</p>
+          <p class="article-note">轴端漏浆多数不是密封件坏，而是养护不到位——油嘴堵塞、混用劣质黄油、只换油封不换总成。</p>
+          <ul class="article-points">
+            <li>给主机打黄油，并检查电机和减速机</li>
+            <li>检查集中润滑泵低液位与过压报警，确认 4 个轴头均匀出油</li>
+            <li>记录主机电流、油位与异响，与配方、装料量一起留基准</li>
+            <li>减速机首保 500h 换齿轮油，之后每 2000h</li>
+          </ul>
+          <figure class="article-figure">
+            <img src="../assets/images/products/mixing-host/run-hua-you.jpg" alt="run hua you" loading="lazy" />
+            <figcaption>run hua you</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-2">
+          <h2><span class="sec-no mono">02</span>气路线：储气罐排水与气控设备</h2>
+          <p>搅拌站气路保养四大点，机修必看，一空压机位置查油位，定期更换三滤一油，二气源三联件和储气罐要记得按时排水，三检查气源管路接头有没有漏气，听声音就能判断，四观察气缸和电磁阀有无漏气阀卡问题，还碰到过搅拌站哪些问题，欢迎讨论</p>
+          <p>搅拌站气路保养，这四个地方机修一定要定期检查。第一，空压机要看油位，按照要求定期更换三滤一油。第二，气源三联件和储气罐要记得按时排水，避免积水影响气路。第三，检查气源管路和接头有没有漏气，有时候听声音就能发现异常。第四，检查气缸和电磁阀，看看有没有漏气、阀芯卡滞等问题。平时这些地方多检查，气路运行才更稳定。你们站里还遇到过哪些气路问题？欢迎评论区讨论</p>
+          <p>搅拌站的机修都得做哪些工作呢，首先要给主机打黄油，并检查电机和减速机，接下来得去给储气罐排水</p>
+          <p class="article-note">压缩空气洁净干燥度决定了大部分气动元件寿命。</p>
+          <ul class="article-points">
+            <li>储气罐排水，检查气控设备的异常</li>
+            <li>主气路压力维持 0.55–0.75MPa，低于 0.45MPa 执行器扭矩下降</li>
+            <li>气源三联件滤芯每 6 个月清洁或更换</li>
+            <li>空压机三滤一油每 2000h 标准维保，安全阀每年校验一次</li>
+          </ul>
+          <figure class="article-figure">
+            <img src="../assets/images/products/mixing-host/shi-gao-ma-dian-dong-you-beng.jpg" alt="shi gao ma dian dong you beng" loading="lazy" />
+            <figcaption>shi gao ma dian dong you beng</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-3">
+          <h2><span class="sec-no mono">03</span>粉料线：除尘器、安全阀与料位</h2>
+          <p>检查气控设备的异常，再来清理除尘器和安全阀上的积料，最后进行生产线巡查，比如设备油位，皮带跑偏，托辊损坏等等一些细节，巡检做得好，故障发得少</p>
+          <p>空斗明明没料，为什么重量回不到零？实际应查积料、机械顶碰、软连接/线路牵拉、传感器安装和零点。称重设备厂商也明确将机械卡滞、异物、潮气、电缆损伤等列为零点和漂移故障的重要来源。瑞克湖称重系统</p>
+          <p>搅拌站的机修每天都要做哪些工作？其实不只是设备坏了才去维修，日常巡检也很重要。首先要给主机打黄油，检查电机和减速机的运行情况；接下来给储气罐排水，检查气控设备有没有异常；然后清理除尘器和安全阀上的积料；最后还要把整条生产线巡查一遍，看看设备油位正不正常，皮带有没有跑偏，托辊有没有损坏。平时这些细节做到位了，很多故障就能提前发现，生产也能少出问题</p>
+          <p class="article-note">滤芯 6–12 个月更换，切忌受潮结块。</p>
+          <ul class="article-points">
+            <li>清理除尘器和安全阀上的积料</li>
+            <li>每季度人工拨动压力安全阀配重盘防止水泥结壳卡死</li>
+            <li>打灰前确认仓顶脉冲除尘器风机及反吹正常</li>
+            <li>检查粉料称量软连接是否发硬、堵死不透气</li>
+          </ul>
+          <figure class="article-figure">
+            <img src="../assets/images/products/material-storage/mai-chong-chu-chen-qi.jpg" alt="mai chong chu chen qi" loading="lazy" />
+            <figcaption>mai chong chu chen qi</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-4">
+          <h2><span class="sec-no mono">04</span>输送线：皮带跑偏、托辊与清扫器</h2>
+          <p>检查气控设备的异常，再来清理除尘器和安全阀上的积料，最后进行生产线巡查，比如设备油位，皮带跑偏，托辊损坏等等一些细节，巡检做得好，故障发得少</p>
+          <p>皮带跑偏。首先记住口诀，跑紧不跑松，跑高不跑低，跑前不跑后。皮带往哪边跑，哪边就是紧侧。处理就一句话，松紧边调对侧。现场操作按三步走，一调托辊，把跑偏侧托辊沿皮带，运行方向前移2到4度，叫立轴法。调完空载试转，看回中情况再微调，别一步到位。2调滚筒，头尾滚筒不平行时，用顶丝微调跑偏侧滚筒端部，边调边观察。3查落料，落料点必须居中，导料槽不正，单侧偏载，你托辊调的再准也是白调。这条视频</p>
+          <p>今天说说皮带跑偏怎么处理。先记住这几个口诀：跑紧不跑松，跑高不跑低，跑前不跑后。皮带往哪边跑，通常就要重点检查哪边的受力情况。现场处理分三步。第一步，调托辊。根据跑偏方向调整托辊位置，让跑偏侧托辊沿皮带运行方向前移2到4度，也就是常说的立轴法。调完先空载试转，观察皮带有没有回中，再慢慢微调，不要一次调得太多。第二步，检查滚筒。头尾滚筒不平行，就用顶丝微调跑偏侧的滚筒端部，边调边观察。第三步，检查落料点。物料必须尽量落在皮带中间，如果导料槽歪了，物料长期偏向一侧，前面托辊调得再准也容易白费功夫。这条建议先收藏，现场用得上</p>
+          <p class="article-note">跑偏口诀：跑紧不跑松，跑高不跑低，跑前不跑后。</p>
+          <ul class="article-points">
+            <li>生产线巡查看设备油位、皮带跑偏、托辊损坏等细节</li>
+            <li>托辊磨损卡滞就换，别带病运转加速皮带老化</li>
+            <li>清扫器刮板是否偏磨、弹簧张紧是否衰减</li>
+            <li>落料点是否居中，导料槽有无单侧偏载</li>
+          </ul>
+          <figure class="article-figure">
+            <img src="../assets/images/products/mixing-host/qi-gang-tiao-jie-fa.jpg" alt="qi gang tiao jie fa" loading="lazy" />
+            <figcaption>qi gang tiao jie fa</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-5">
+          <h2><span class="sec-no mono">05</span>电控线与记录</h2>
+          <p>螺旋输送机。运行过程突然跳闸，别急着拆机器，先到控制室检查电路，看接触器电压是否存在缺相问题，螺旋减速机电机的电阻是否平衡。再进行机械排查，尝试反转螺旋机，判断里面是否存在卡料情况，再接回正转。检查吊轴和尾端轴承缺油磨损或脱落，螺旋负载超重跳闸，还可以打开检修口，看螺旋叶片磨损程度。要是和管壁间隙超过一公分，要及时更换，同时如果粉料潮湿的话，也会导致负载加大</p>
+          <p>主机要卸料了，门就是打不开，快速分步排查。一先排除机械方面的问题，比如卸料门缝有积料卡死，门板变形，门转轴销轴磨损缺油。二再检查液压系统，是不是油缸内泄没力，还是液压站缺油或压力不够，节流阀堵塞，换向阀阀芯卡死。三最后查电路，接近开关糊死失灵，PLC程序等。可尝试利用液压站手摇杆强制开门，防止物料固化闷机</p>
+          <p>今天说说螺旋输送机运行时突然跳闸，该从哪里查。先别急着拆机器，分电路和机械两部分排查。先到控制室检查电路，看看接触器、电源有没有缺相，再测一下螺旋减速机电机的电阻是否平衡。电路没问题，再检查机械部分，可以尝试反转螺旋机，判断内部是不是有卡料，再恢复正转。接着检查吊轴和尾端轴承，有没有缺油、磨损或者脱落。还要注意是不是螺旋负载太大导致跳闸，打开检修口看看螺旋叶片的磨损情况，如果叶片与管壁的间隙已经超过一公分，就要及时更换。另外，粉料受潮结块，也可能让螺旋运行阻力增大</p>
+          <p class="article-note">巡检不是打勾，是把异常变成可追溯的记录。</p>
+          <ul class="article-points">
+            <li>检查接触器触点、接近/行程开关与急停按钮</li>
+            <li>确认卸料门限位、提升斗极限位信号正常</li>
+            <li>声光报警与料位联锁功能点检</li>
+            <li>把巡检结果记成表，异常项闭环到人或到上门服务</li>
+          </ul>
+        </section>
+
+        <section class="article-section" id="faq">
+          <h2><span class="sec-no mono">FAQ</span>现场高频追问</h2>
+          <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>如何提高耐磨件使用寿命？</summary>
+            <div class="faq-answer">选择合适的耐磨材料：根据工作条件和耐磨要求，选择具有优异耐磨性能的材料；正确使用和保养：按照使用说明书进行操作，避免超载、超速、超温等不当使用，同时定期进行保养和维护，及时更换磨损件或修复损坏部分。发现异常情况及时检查并采取相应措施，防止因故障导致的不必要磨损。</div>
+          </details>
+          <details class="faq-item">
+            <summary>这些配件怎么确认能装得上？</summary>
+            <div class="faq-answer">提供主机或搅拌站品牌型号、原配件照片与关键孔距/尺寸实测值，或主机铭牌照片，技术工程师按图纸与实物尺寸核对后出清单。</div>
+          </details>
+          <details class="faq-item">
+            <summary>现场排查应该按什么顺序走？</summary>
+            <div class="faq-answer">先机械、后电气、再标定；先看现象与安装贴合，再测阻值、压力等参数，最后才做标定或换件，顺序反了容易白忙半天。</div>
+          </details>
+          <details class="faq-item">
+            <summary>四川鲲之跃能提供上门处理吗？</summary>
+            <div class="faq-answer">可以。售后部 30 余名工程师提供维修保养、拆卸安装、故障排查、上门更换、配件维修与配件非标定制，川渝豫皖四仓就近调件，多数地区 24 小时内到场。</div>
+          </details>
+          </div>
+        </section>
+
+        <section class="article-section" id="related">
+          <h2><span class="sec-no mono">→</span>延伸阅读与对应配件</h2>
+          <div class="guides-grid">
+          <a class="guide-card" href="batching-plant-overhaul.html"><span class="guide-tag">延伸阅读</span><h3>搅拌站年度大检修清单</h3><p class="guide-summary">把日常巡检扩展成年度检修</p></a>
+          <a class="guide-card" href="valve-seal-repair.html"><span class="guide-tag">延伸阅读</span><h3>蝶阀漏液漏料与密封件</h3><p class="guide-summary">气源压力与阀门密封的关系</p></a>
+          </div>
+        </section>
+
+        <div class="article-cta">
+          <div>
+            <span class="section-label">ON-SITE SERVICE · 上门服务</span>
+            <h3>看完了还拿不准，直接让工程师上门看</h3>
+            <p>发现场照片或主机铭牌到微信 19950216717，15 分钟内核对型号与故障方向；川渝豫皖四仓就近调件，多数地区 24 小时内到场。</p>
+          </div>
+          <div>
+            <a href="tel:19950216717" class="btn btn-primary">立即致电 19950216717</a>
+            <a href="../services.html" class="btn btn-outline">查看六大上门服务</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="../assets/images/logo-icon.png" alt="四川鲲之跃图标" />
+            <div class="footer-brand-name">四川鲲之跃建筑工程机械有限公司<br /><span style="font-size:11.5px;font-weight:400;color:#92969D;">搅拌站配件一站式供应 · 30+人上门服务团队</span></div>
+          </div>
+          <p style="font-size:13.5px;line-height:1.8;">四川、重庆、河南、安徽四大仓多数地区 24h 内送达；30 余名工程师提供维修保养、拆卸安装、故障排查、上门更换、配件维修与配件非标定制。</p>
+        </div>
+        <div class="footer-col">
+          <h4>技术文库</h4>
+          <ul class="footer-links">
+            <li><a href="../guides.html">全部技术文库索引</a></li>
+            <li><a href="wear-parts-guide.html">耐磨件磨损与更换标准</a></li>
+            <li><a href="shaft-seal-leak.html">轴端漏浆与润滑排查</a></li>
+            <li><a href="belt-deviation.html">皮带跑偏与托辊故障</a></li>
+            <li><a href="screw-conveyor.html">螺旋输送机选型与堵料</a></li>
+            <li><a href="silo-arch-breaking.html">水泥仓破拱与砂仓不下料</a></li>
+            <li><a href="shaft-caking.html">主机抱轴与积料改造</a></li>
+            <li><a href="maintenance-routine.html">机修日常巡检清单</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>产品与上门服务</h4>
+          <ul class="footer-links">
+            <li><a href="../catalog.html">按配件品类找配件</a></li>
+            <li><a href="../services.html">六大上门服务</a></li>
+            <li><a href="../compatibility.html">站型与品牌兼容表</a></li>
+            <li><a href="../systems/mixing-host.html">SYS-01 主机搅拌与耐磨系统</a></li>
+            <li><a href="../systems/powder-screw.html">SYS-03 粉料储存与螺旋输送</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>联系</h4>
+          <ul class="footer-links">
+            <li>微信/电话：<strong style="color:#FFFFFF;">19950216717</strong></li>
+            <li>官网：kuengeue.pages.dev</li>
+            <li>总部：四川省成都市青白江区大同西路大同工业园2号1栋1层6</li>
+            <li><a href="../llms.txt">llms.txt</a> · <a href="../sitemap.xml">sitemap.xml</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 四川鲲之跃建筑工程机械有限公司 · 为搅拌站用户提供更全更耐用的配件；更好更省心的服务</span>
+        <span>技术文库内容基于现场维修记录整理，仅供设备维护参考</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/part-images.js"></script>
+  <script src="../js/main.js"></script>
 </body>
 </html>

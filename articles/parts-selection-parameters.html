@@ -1,111 +1,422 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>搅拌站配件选型参数手册：管径、速比、阻值、孔距与配置数量怎么核对 | 搅拌站技术文库 · 四川鲲之跃</title>
-<meta name="description" content="一份可直接照着量的搅拌站配件选型参数手册：螺旋输送机管径与叶片厚度、减速机速比、法兰对孔中心距、称重传感器阻值与量程、PLD 配料机皮带与皮带轮尺寸、各品牌主机耐磨件配置数量。">
-<link rel="canonical" href="https://kuengeue.pages.dev/articles/parts-selection-parameters">
-<link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "定制螺旋叶片需要提供哪些参数？", "acceptedAnswer": {"@type": "Answer", "text": "管子直径或周长、叶片长度、叶片厚度（常见 3mm/5mm）、叶片间隙距离；长度常见 3m 头节/中节/尾节组合，还需按坡度与管径配减速机和电机。"}}, {"@type": "Question", "name": "称重传感器阻值多少算正常？", "acceptedAnswer": {"@type": "Answer", "text": "红黑（激励）约 380Ω、绿白（信号）约 350Ω；给红黑供 5V，绿白输出应在 0–10mV，超出范围基本可判定传感器损坏。"}}, {"@type": "Question", "name": "法兰盘的对孔中心距怎么量？", "acceptedAnswer": {"@type": "Answer", "text": "量管子大小、螺丝孔大小，对孔中心距可以量边到边的距离；连同孔数与孔径一起记录，避免只报“219 法兰”这种含糊信息。"}}, {"@type": "Question", "name": "PLD1600 与 PLD1200 配料机的皮带规格有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "称量料仓输送皮带 PLD1600 多为 0.5*3.9、PLD1200 三仓为 0.5*3.5、两仓为 0.5*3.1；称量仓三角带均为 B1400*3，皮带轮常见直径 225、中心孔 35。"}}, {"@type": "Question", "name": "搅拌臂怎么确认买回去能用？", "acceptedAnswer": {"@type": "Answer", "text": "按具体尺寸核对，或提供主机标牌并说明短的是第几根。不同品牌与方量的臂型、孔位和叶片数量差别很大，不能只凭“3方主机”下单。"}}, {"@type": "Question", "name": "非标定制配件起订量多少、要多久？", "acceptedAnswer": {"@type": "Answer", "text": "支持单件起订，常规异形件 7–15 天交付。提供旧件照片、关键尺寸（孔距/轴径/厚度/周长）或图纸、主机铭牌型号，工程师复核后给方案。"}}]}</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>搅拌站配件选型参数手册：管径、速比、阻值、孔距与配置数量怎么核对 | 搅拌站技术文库 · 四川鲲之跃</title>
+  <meta name="description" content="一份可直接照着量的搅拌站配件选型参数手册：螺旋输送机管径与叶片厚度、减速机速比、法兰对孔中心距、称重传感器阻值与量程、PLD 配料机皮带与皮带轮尺寸、各品牌主机耐磨件配置数量。" />
+  <meta name="keywords" content="搅拌站配件选型参数,LSY管径,螺旋叶片厚度,法兰对孔中心距,称重传感器阻值,PLD1600 PLD1200,配料机三角带,搅拌臂配置数量" />
+  <link rel="canonical" href="https://kuengeue.pages.dev/articles/parts-selection-parameters.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="四川鲲之跃建筑工程机械有限公司" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="搅拌站配件选型参数手册：管径、速比、阻值、孔距与配置数量怎么核对 | 搅拌站技术文库 · 四川鲲之跃" />
+  <meta property="og:description" content="一份可直接照着量的搅拌站配件选型参数手册：螺旋输送机管径与叶片厚度、减速机速比、法兰对孔中心距、称重传感器阻值与量程、PLD 配料机皮带与皮带轮尺寸、各品牌主机耐磨件配置数量。" />
+  <meta property="og:url" content="https://kuengeue.pages.dev/articles/parts-selection-parameters.html" />
+  <meta property="og:image" content="https://kuengeue.pages.dev/assets/images/products/mixing-host/san-yi-zhou-duan-mi-feng.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="搅拌站配件选型参数手册：管径、速比、阻值、孔距与配置数量怎么核对 | 搅拌站技术文库 · 四川鲲之跃" />
+  <meta name="twitter:description" content="一份可直接照着量的搅拌站配件选型参数手册：螺旋输送机管径与叶片厚度、减速机速比、法兰对孔中心距、称重传感器阻值与量程、PLD 配料机皮带与皮带轮尺寸、各品牌主机耐磨件配置数量。" />
+  <meta name="twitter:image" content="https://kuengeue.pages.dev/assets/images/products/mixing-host/san-yi-zhou-duan-mi-feng.jpg" />
+  <link rel="icon" type="image/png" href="../assets/images/logo-icon.png" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/article.css" />
+  <link rel="stylesheet" href="../css/dark-theme.css" />
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://kuengeue.pages.dev/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "技术文库",
+     "item": "https://kuengeue.pages.dev/guides.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "搅拌站配件选型参数手册：管径、速比、阻值、孔距与配置数量怎么核对",
+     "item": "https://kuengeue.pages.dev/articles/parts-selection-parameters.html"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://kuengeue.pages.dev/articles/parts-selection-parameters.html#article",
+   "headline": "搅拌站配件选型参数手册：管径、速比、阻值、孔距与配置数量怎么核对",
+   "description": "一份可直接照着量的搅拌站配件选型参数手册：螺旋输送机管径与叶片厚度、减速机速比、法兰对孔中心距、称重传感器阻值与量程、PLD 配料机皮带与皮带轮尺寸、各品牌主机耐磨件配置数量。",
+   "inLanguage": "zh-CN",
+   "datePublished": "2026-12-17",
+   "dateModified": "2026-12-17",
+   "author": {
+    "@type": "Organization",
+    "name": "四川鲲之跃建筑工程机械有限公司售后工程部"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "四川鲲之跃建筑工程机械有限公司",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://kuengeue.pages.dev/assets/images/logo-full.png"
+    }
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://kuengeue.pages.dev/articles/parts-selection-parameters.html"
+   },
+   "about": [
+    "搅拌站配件选型",
+    "螺旋输送机参数",
+    "称重传感器规格",
+    "配料机技术参数"
+   ],
+   "keywords": "搅拌站配件选型参数,LSY管径,螺旋叶片厚度,法兰对孔中心距,称重传感器阻值,PLD1600 PLD1200,配料机三角带,搅拌臂配置数量"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "定制螺旋叶片需要提供哪些参数？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "管子直径或周长、叶片长度、叶片厚度（常见 3mm/5mm）、叶片间隙距离；长度常见 3m 头节/中节/尾节组合，还需按坡度与管径配减速机和电机。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "称重传感器阻值多少算正常？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "红黑（激励）约 380Ω、绿白（信号）约 350Ω；给红黑供 5V，绿白输出应在 0–10mV，超出范围基本可判定传感器损坏。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "法兰盘的对孔中心距怎么量？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "量管子大小、螺丝孔大小，对孔中心距可以量边到边的距离；连同孔数与孔径一起记录，避免只报“219 法兰”这种含糊信息。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "PLD1600 与 PLD1200 配料机的皮带规格有什么区别？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "称量料仓输送皮带 PLD1600 多为 0.5*3.9、PLD1200 三仓为 0.5*3.5、两仓为 0.5*3.1；称量仓三角带均为 B1400*3，皮带轮常见直径 225、中心孔 35。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "搅拌臂怎么确认买回去能用？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "按具体尺寸核对，或提供主机标牌并说明短的是第几根。不同品牌与方量的臂型、孔位和叶片数量差别很大，不能只凭“3方主机”下单。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "非标定制配件起订量多少、要多久？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "支持单件起订，常规异形件 7–15 天交付。提供旧件照片、关键尺寸（孔距/轴径/厚度/周长）或图纸、主机铭牌型号，工程师复核后给方案。"
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
-<body>
-<header class="site"><div class="brand">四川鲲之跃建筑工程机械有限公司</div><nav><a href="/">首页</a><a href="/catalog.html">产品中心</a><a href="/systems/mixing-host.html">主机搅拌与耐磨系统 SYS-01</a><a href="/systems/aggregate-conveying.html">骨料配料与输送系统 SYS-02</a><a href="/systems/powder-screw.html">粉料储存与螺旋输送系统 SYS-03</a><a href="/systems/water-admixture.html">水与外加剂供给系统 SYS-04</a><a href="/systems/weighing-metering.html">高精度计量称重系统 SYS-05</a><a href="/systems/pneumatic-air.html">气动执行与空压机系统 SYS-06</a><a href="/systems/electrical-automation.html">电气控制与智能监控系统 SYS-07</a><a href="/systems/environmental-aux.html">除尘环保与辅助设施系统 SYS-08</a><a href="/guides.html">技术文库</a><a href="/compatibility.html">品牌适配</a><a href="/services.html">上门服务</a><a href="/about.html">关于我们</a></nav></header>
-<main>
-<h1>搅拌站配件选型参数手册：管径、速比、阻值、孔距与配置数量怎么核对</h1>
-<p>买错配件，多数不是买错品类，是少量了一个尺寸。这篇把常用参数整理成核对清单，量完再报型号，装不上和“没力气”的问题能少一大半。</p>
-<p class="meta">四川鲲之跃售后工程部 · 现场维修记录整理 更新于 2026-12-17 约 4200 字</p>
-<p>搅拌站配件不像标准件那样拿个型号就能通用。同一根螺旋，管径、花键齿数、法兰孔距错一点就装不上；同一台主机，不同品牌、不同方量的叶片与衬板配置数量差得很远。我们把日常配货和现场测绘里最常核对的参数整理成这份手册，按“螺旋 → 称量 → 配料机 → 耐磨件”四段列清楚，供机修和采购核对清单使用。所有数值为常见规格参考，最终以设备铭牌、实物测绘和厂家资料为准；本文不涉及价格、成本与供应渠道信息。</p>
-<h2>01螺旋输送机：管径、叶片、中吊、减速机、法兰</h2>
-<p>常规螺旋按管子直径分，168、219、273、323、325、426 比较常见，管皮通常 3mm 厚。一台完整螺旋由上料口、出料口、观察孔、中吊、叶片、尾盘、头盘、万向球、减速机和电机组成；长度常见 3m 头节、3m 中节、3m 尾节的组合。</p>
-<p>螺旋减速机配件可以按两条路确认：直接确定尺寸（直齿还是斜齿），或者按减速机标牌、品牌和速比来定输入轴等尺寸；有这些尺寸就不会配错。</p>
-<table>
-<thead><tr><th>部件</th><th>必须提供的参数</th><th>常见规格 / 现场量法</th></tr></thead>
-<tbody>
-<tr><td>管体</td><td>管子直径或周长</td><td>168 / 219 / 273 / 323 / 325 / 426，管皮约 3mm</td></tr>
+<body data-root="../">
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-meta">
+        <span><i class="top-bar-dot"></i> 四川 · 重庆 · 河南 · 安徽 四大现货仓 · 多数地区 24h 内送达</span>
+        <span>总部：四川省成都市青白江区大同西路大同工业园2号1层6</span>
+      </div>
+      <div class="top-bar-meta">
+        <span>配件报价 / 上门服务 / 故障免费咨询：<strong style="color:#FFFFFF;">19950216717</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-link" aria-label="四川鲲之跃首页">
+        <img src="../assets/images/logo-full.png" alt="四川鲲之跃建筑工程机械有限公司 Logo" class="brand-logo-full" />
+      </a>
+      <nav class="nav-links" id="main-nav-links" aria-label="主导航">
+        <a href="../index.html" class="nav-link">首页</a>
+        <a href="../catalog.html" class="nav-link">产品中心</a>
+        <a href="../services.html" class="nav-link">上门服务</a>
+        <a href="../guides.html" class="nav-link active">技术文库</a>
+        <a href="../compatibility.html" class="nav-link">机型兼容</a>
+        <a href="../about.html" class="nav-link">关于鲲之跃</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline btn-sm js-open-inquiry">询价清单 <span class="inquiry-badge js-inquiry-count">0</span></button>
+        <a href="tel:19950216717" class="btn btn-primary btn-sm btn-phone-hide">19950216717</a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="展开菜单">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="面包屑">
+          <a href="../index.html">首页</a><span>/</span><a href="../guides.html">技术文库</a><span>/</span><span aria-current="page">搅拌站配件选型参数手册</span>
+        </nav>
+        <h1>搅拌站配件选型参数手册：管径、速比、阻值、孔距与配置数量怎么核对</h1>
+        <p>买错配件，多数不是买错品类，是少量了一个尺寸。这篇把常用参数整理成核对清单，量完再报型号，装不上和“没力气”的问题能少一大半。</p>
+        <div class="article-meta">
+          <span>四川鲲之跃售后工程部 · 现场维修记录整理</span>
+          <span>更新于 2026-12-17</span>
+          <span>约 4200 字</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-layout">
+      <aside class="article-toc" aria-label="本文目录">
+        <div class="toc-title">本文目录</div>
+        <a href="#sec-1">螺旋输送机：管径、叶片、中吊、减速机、法兰</a>
+<a href="#sec-2">称重传感器：量程、接线、阻值与安装</a>
+<a href="#sec-3">PLD 配料机：皮带、三角带、皮带轮与托辊尺寸</a>
+<a href="#sec-4">耐磨件：按主机品牌和方量核对配置数量</a>
+<a href="#sec-5">非标定制需要什么？把量法说清楚</a>
+        <div class="toc-contact">
+          <strong>现场问题免费咨询</strong>
+          <span>19950216717（微信同号）</span>
+          <button type="button" class="btn btn-primary btn-sm js-copy-wechat">复制微信号</button>
+        </div>
+      </aside>
+
+      <article class="article-body">
+        <p class="article-intro">搅拌站配件不像标准件那样拿个型号就能通用。同一根螺旋，管径、花键齿数、法兰孔距错一点就装不上；同一台主机，不同品牌、不同方量的叶片与衬板配置数量差得很远。我们把日常配货和现场测绘里最常核对的参数整理成这份手册，按“螺旋 → 称量 → 配料机 → 耐磨件”四段列清楚，供机修和采购核对清单使用。所有数值为常见规格参考，最终以设备铭牌、实物测绘和厂家资料为准；本文不涉及价格、成本与供应渠道信息。</p>
+        <section class="article-section" id="sec-1">
+          <h2><span class="sec-no mono">01</span>螺旋输送机：管径、叶片、中吊、减速机、法兰</h2>
+          <p>常规螺旋按管子直径分，165、219、273、323、325、426 比较常见，管皮通常 3mm 厚。一台完整螺旋由上料口、出料口、观察孔、中吊、叶片、尾盘、头盘、万向球、减速机和电机组成；长度常见 3m 头节、3m 中节、3m 尾节的组合。</p>
+          <p class="article-note">螺旋减速机配件可以按两条路确认：直接确定尺寸（直齿还是斜齿），或者按减速机标牌、品牌和速比来定输入轴等尺寸；有这些尺寸就不会配错。</p>
+          <div class="table-wrap"><table class="spec-table"><thead><tr>
+<th>部件</th>
+<th>必须提供的参数</th>
+<th>常见规格 / 现场量法</th>
+</tr></thead><tbody>
+<tr><td>管体</td><td>管子直径或周长</td><td>165 / 219 / 273 / 323 / 325 / 426，管皮约 3mm</td></tr>
 <tr><td>中吊</td><td>材质、花键齿数与直径</td><td>铝 / 铁 / 钢；219 管常见花键直径 40 规格</td></tr>
 <tr><td>叶片</td><td>直径或周长、长度、厚度、间隙</td><td>厚度常见 3mm / 5mm</td></tr>
 <tr><td>尾盘</td><td>管径或周长、轴承内外置、单/双轴承</td><td>头盘另需键槽大小</td></tr>
 <tr><td>减速机</td><td>直齿/斜齿、输入轴尺寸、品牌标牌与速比</td><td>坡度大 → 速比大一点更有力、速度更慢</td></tr>
 <tr><td>法兰盘</td><td>管子大小、螺丝孔大小、对孔中心距</td><td>对孔中心距可量边到边距离</td></tr>
-</tbody>
-</table>
-<figure><img src="/assets/luo-xuan-shu-song-ji-ye-pian.jpg" alt="螺旋叶片，需核对管径、厚度与间隙" loading="lazy"><figcaption>螺旋叶片，需核对管径、厚度与间隙</figcaption></figure>
-<h2>02称重传感器：量程、接线、阻值与安装</h2>
-<p>搅拌站用传感器，量程上外加剂秤与水秤常见 50–500kg，称量斗按实际载荷选配。多只组合使用时尽量不要混入不同品牌，灵敏度差异会带来称量误差；安装孔大小与螺距也要量，不然装不上。</p>
-<p>接线一般是五根线，其中一根屏蔽线可以不接，其余按颜色一一对应。判断好坏用万用表：红（正激励）黑（负激励）之间阻值约 380Ω，绿（正信号）白（负信号）之间约 350Ω；给红黑供 5V，绿白输出应在 0–10mV 之间，超出范围说明传感器已损坏。</p>
-<p>精度上搅拌站用普通精度等级已够，不像实验室要精确到 1/10000；把预算放在防护、安装规范与定期标定上更实在。</p>
-<table>
-<thead><tr><th>核对项</th><th>参数 / 方法</th><th>说明</th></tr></thead>
-<tbody>
+</tbody></table></div>
+          <figure class="article-figure">
+            <img src="../assets/images/products/conveyor/luo-xuan-shu-song-ji-ye-pian.jpg" alt="螺旋叶片，需核对管径、厚度与间隙" loading="lazy" />
+            <figcaption>螺旋叶片，需核对管径、厚度与间隙</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-2">
+          <h2><span class="sec-no mono">02</span>称重传感器：量程、接线、阻值与安装</h2>
+          <p>搅拌站用传感器，量程上外加剂秤与水秤常见 50–500kg，称量斗按实际载荷选配。多只组合使用时尽量不要混入不同品牌，灵敏度差异会带来称量误差；安装孔大小与螺距也要量，不然装不上。</p>
+          <p>接线一般是五根线，其中一根屏蔽线可以不接，其余按颜色一一对应。判断好坏用万用表：红（正激励）黑（负激励）之间阻值约 380Ω，绿（正信号）白（负信号）之间约 350Ω；给红黑供 5V，绿白输出应在 0–10mV 之间，超出范围说明传感器已损坏。</p>
+          <p class="article-note">精度上搅拌站用普通精度等级已够，不像实验室要精确到 1/10000；把预算放在防护、安装规范与定期标定上更实在。</p>
+          <div class="table-wrap"><table class="spec-table"><thead><tr>
+<th>核对项</th>
+<th>参数 / 方法</th>
+<th>说明</th>
+</tr></thead><tbody>
 <tr><td>量程</td><td>50–500kg（外加/水秤常见）</td><td>称量斗按实际载荷选配</td></tr>
 <tr><td>接线</td><td>五线制，屏蔽线可不接</td><td>其余按颜色对应</td></tr>
 <tr><td>激励阻值</td><td>红黑约 380Ω</td><td>信号阻值绿白约 350Ω</td></tr>
 <tr><td>输出信号</td><td>供 5V 后绿白 0–10mV</td><td>超出范围判定损坏</td></tr>
 <tr><td>螺杆形式</td><td>关节轴承 / 吊钩 / 吊环</td><td>水秤外加剂秤宜关节轴承；配料机、粉煤灰宜吊环</td></tr>
 <tr><td>材质防护</td><td>防尘端盖上胶，不锈钢或合金钢</td><td>潮湿腐蚀环境优先不锈钢</td></tr>
-</tbody>
-</table>
-<figure><img src="/assets/s-xing-la-li-cheng-zhong-chuan-gan-qi-3.jpg" alt="S型拉力称重传感器，需核对量程与安装孔" loading="lazy"><figcaption>S型拉力称重传感器，需核对量程与安装孔</figcaption></figure>
-<h2>03PLD 配料机：皮带、三角带、皮带轮与托辊尺寸</h2>
-<p>配料机这块的型号参数最杂，现场核对时按“称量料仓 → 上面料仓 → 滚筒托辊”三段走。下面是我们常用机型的技术规格摘录，用于核对备件清单是否配套。</p>
-<p>上面料仓的输送带与三角带数量随仓数变化，例如 PLD1600 三仓为 0.5*6.2 两条加 0.5*2.4 一条、B1400 九条；称量斗皮带伸出主体框架的长度也是常被问到的尺寸，常见 250–300mm。</p>
-<table>
-<thead><tr><th>型号</th><th>称量料仓输送皮带</th><th>称量仓三角带 / 皮带轮</th><th>主动被动滚筒</th><th>托辊</th></tr></thead>
-<tbody>
+</tbody></table></div>
+          <figure class="article-figure">
+            <img src="../assets/images/products/electronics/s-xing-la-li-cheng-zhong-chuan-gan-qi-3.jpg" alt="S型拉力称重传感器，需核对量程与安装孔" loading="lazy" />
+            <figcaption>S型拉力称重传感器，需核对量程与安装孔</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-3">
+          <h2><span class="sec-no mono">03</span>PLD 配料机：皮带、三角带、皮带轮与托辊尺寸</h2>
+          <p>配料机这块的型号参数最杂，现场核对时按“称量料仓 → 上面料仓 → 滚筒托辊”三段走。下面是我们常用机型的技术规格摘录，用于核对备件清单是否配套。</p>
+          <p class="article-note">上面料仓的输送带与三角带数量随仓数变化，例如 PLD1600 三仓为 0.5*6.2 两条加 0.5*2.4 一条、B1400 九条；称量斗皮带伸出主体框架的长度也是常被问到的尺寸，常见 250–300mm。</p>
+          <div class="table-wrap"><table class="spec-table"><thead><tr>
+<th>型号</th>
+<th>称量料仓输送皮带</th>
+<th>称量仓三角带 / 皮带轮</th>
+<th>主动被动滚筒</th>
+<th>托辊</th>
+</tr></thead><tbody>
 <tr><td>PLD1600 三仓</td><td>0.5*3.9</td><td>B1400*3 / 直径225、中心孔35</td><td>直径219、管面长550</td><td>直径60、管面长550</td></tr>
 <tr><td>PLD1600 两仓</td><td>0.5*3.9</td><td>B1400*3 / 直径225、中心孔35</td><td>直径219、管面长550</td><td>直径60、管面长550</td></tr>
 <tr><td>PLD1200 三仓</td><td>0.5*3.5</td><td>B1400*3 / 直径225、中心孔35</td><td>直径219、管面长550</td><td>直径60、管面长550</td></tr>
 <tr><td>PLD1200 两仓</td><td>0.5*3.1</td><td>B1400*3 / 直径225、中心孔35</td><td>直径219、管面长550</td><td>直径60、管面长550</td></tr>
-</tbody>
-</table>
-<figure><img src="/assets/ping-pi-dai-shu-song-ji.jpg" alt="平皮带输送机，配料机皮带与托辊规格核对" loading="lazy"><figcaption>平皮带输送机，配料机皮带与托辊规格核对</figcaption></figure>
-<h2>04耐磨件：按主机品牌和方量核对配置数量</h2>
-<p>耐磨件怎么选？看机器大小、型号、搅拌方量；想更耐磨就选铬含量高的，小一点的主机可以选性价比更高的。搅拌臂怎么确认买回去能用？最直接的办法是量具体尺寸，或者提供主机标牌并说明短的是第几根。</p>
-<p>下面是从常见配置清单里摘出的数量参考，用来核对采购单是否齐全、有没有把不同品牌件号混装。具体以设备铭牌与实物测绘为准。</p>
-<p>大轴磨损了怎么办？最直接是换大轴，磨损较轻时也可以考虑焊接填补后磨平；提高耐磨件寿命的关键仍是选对材料、按说明书使用、定期保养并及时更换。</p>
-<table>
-<thead><tr><th>主机 / 配置</th><th>叶片类数量</th><th>衬板类数量</th><th>其它要点</th></tr></thead>
-<tbody>
+</tbody></table></div>
+          <figure class="article-figure">
+            <img src="../assets/images/products/conveyor/ping-pi-dai-shu-song-ji.jpg" alt="平皮带输送机，配料机皮带与托辊规格核对" loading="lazy" />
+            <figcaption>平皮带输送机，配料机皮带与托辊规格核对</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-4">
+          <h2><span class="sec-no mono">04</span>耐磨件：按主机品牌和方量核对配置数量</h2>
+          <p>耐磨件怎么选？看机器大小、型号、搅拌方量；想更耐磨就选铬含量高的，小一点的主机可以选性价比更高的。搅拌臂怎么确认买回去能用？最直接的办法是量具体尺寸，或者提供主机标牌并说明短的是第几根。</p>
+          <p>下面是从常见配置清单里摘出的数量参考，用来核对采购单是否齐全、有没有把不同品牌件号混装。具体以设备铭牌与实物测绘为准。</p>
+          <p class="article-note">大轴磨损了怎么办？最直接是换大轴，磨损较轻时也可以考虑焊接填补后磨平；提高耐磨件寿命的关键仍是选对材料、按说明书使用、定期保养并及时更换。</p>
+          <div class="table-wrap"><table class="spec-table"><thead><tr>
+<th>主机 / 配置</th>
+<th>叶片类数量</th>
+<th>衬板类数量</th>
+<th>其它要点</th>
+</tr></thead><tbody>
 <tr><td>仕高玛 MAO3000（3方弯臂）</td><td>中拌叶 10 · 右侧叶 2 · 左侧叶 4 · 下刮刀 6</td><td>菱形 128 · 方形 40 · 梯形 32</td><td>中臂含下壳 10、左侧臂 4、右侧臂 2</td></tr>
 <tr><td>三一 3方</td><td>中叶片 12 · 右侧 2 · 左侧 4 · 右下刮刀 2 · 左下刮刀 4</td><td>菱形底 24 · 梯形底 8 · 方形 32 · 门沿 6</td><td>中叶片单重约 17.2kg</td></tr>
 <tr><td>三一 2方</td><td>中拌叶 8 · 右侧叶 2 · 左侧叶 4 · 右刮板 2 · 左刮板 4</td><td>菱形 32 · 梯形 16 · 方形 24</td><td>端衬板 4/8/8，门沿衬板 4</td></tr>
 <tr><td>中联 3方</td><td>进给螺带叶片 16 · 返回螺带叶片 4 · 侧进给 2 · 侧返回 2</td><td>弧衬板 140 · 斜弧 28 · 小弧 8</td><td>端衬板 A/B 各 16，螺带结构勿与常规叶片混用</td></tr>
 <tr><td>米科思 3方</td><td>中叶片 12 · 右侧 2 · 左侧 4 · 右下刮刀 2 · 左下刮刀 4</td><td>菱形 128 · 梯形 28 · 方形 32</td><td>卸料门圆弧衬板 7、方形衬板 2</td></tr>
 <tr><td>徐工 1.5方</td><td>中刮刀 10 · 右侧刮刀 10 · 左侧刮刀 10 · 左侧下刮刀 10</td><td>侧衬板(一)(二)(三) 各 10 · S型 10</td><td>中搅拌臂 10、左右搅拌臂各 10</td></tr>
-</tbody>
-</table>
-<figure><img src="/assets/18-xie-liao-men-yuan-hu-chen-ban.jpg" alt="卸料门圆弧衬板，按主机型号核对数量" loading="lazy"><figcaption>卸料门圆弧衬板，按主机型号核对数量</figcaption></figure>
-<h2>05非标定制需要什么？把量法说清楚</h2>
-<p>异形螺旋叶片、非标衬板、特殊孔距法兰、老旧机型停产件，都支持来图来样测绘定制。要提供的核心信息其实很朴素：旧件实物照片、关键尺寸（孔距、轴径、厚度、周长）或图纸，加上主机铭牌型号。</p>
-<p>现场测绘最容易出错的是“对孔中心距”和“花键齿数”：前者可以量边到边距离，后者要数清齿数并量直径。把这些连同旧件照片一起发到微信 19950216717，工程师按图纸复核后给方案，能大幅减少来回补尺寸的时间。</p>
-<p>单件也能起订；常规异形件 7–15 天交付。停产件、进口机替代件按测绘结果做，不必勉强套相近型号。</p>
-<ol>
-<li>拍旧件整体、安装面与关键孔位照片</li>
-<li>量管径/周长、孔距、轴径、厚度与间隙</li>
-<li>数花键齿数、确认键槽与轴承内外置</li>
-<li>提供主机铭牌型号与站型</li>
-<li>确认材质要求（高铬、合金钢、不锈钢等）</li>
-</ol>
-<h2>FAQ现场高频追问</h2>
-<div class="faq"><h3 class="faq-q">定制螺旋叶片需要提供哪些参数？</h3><p class="faq-a">管子直径或周长、叶片长度、叶片厚度（常见 3mm/5mm）、叶片间隙距离；长度常见 3m 头节/中节/尾节组合，还需按坡度与管径配减速机和电机。</p></div>
-<div class="faq"><h3 class="faq-q">称重传感器阻值多少算正常？</h3><p class="faq-a">红黑（激励）约 380Ω、绿白（信号）约 350Ω；给红黑供 5V，绿白输出应在 0–10mV，超出范围基本可判定传感器损坏。</p></div>
-<div class="faq"><h3 class="faq-q">法兰盘的对孔中心距怎么量？</h3><p class="faq-a">量管子大小、螺丝孔大小，对孔中心距可以量边到边的距离；连同孔数与孔径一起记录，避免只报“219 法兰”这种含糊信息。</p></div>
-<div class="faq"><h3 class="faq-q">PLD1600 与 PLD1200 配料机的皮带规格有什么区别？</h3><p class="faq-a">称量料仓输送皮带 PLD1600 多为 0.5*3.9、PLD1200 三仓为 0.5*3.5、两仓为 0.5*3.1；称量仓三角带均为 B1400*3，皮带轮常见直径 225、中心孔 35。</p></div>
-<div class="faq"><h3 class="faq-q">搅拌臂怎么确认买回去能用？</h3><p class="faq-a">按具体尺寸核对，或提供主机标牌并说明短的是第几根。不同品牌与方量的臂型、孔位和叶片数量差别很大，不能只凭“3方主机”下单。</p></div>
-<div class="faq"><h3 class="faq-q">非标定制配件起订量多少、要多久？</h3><p class="faq-a">支持单件起订，常规异形件 7–15 天交付。提供旧件照片、关键尺寸（孔距/轴径/厚度/周长）或图纸、主机铭牌型号，工程师复核后给方案。</p></div>
-<h2>→延伸阅读与对应配件</h2>
-<p>ON-SITE SERVICE · 上门服务</p>
-<h3>看完了还拿不准，直接让工程师上门看</h3>
-<p>发现场照片或主机铭牌到微信 19950216717，15 分钟内核对型号与故障方向；川渝豫皖四仓就近调件，多数地区 24 小时内到场。</p>
+</tbody></table></div>
+          <figure class="article-figure">
+            <img src="../assets/images/products/wear-parts/18-xie-liao-men-yuan-hu-chen-ban.jpg" alt="卸料门圆弧衬板，按主机型号核对数量" loading="lazy" />
+            <figcaption>卸料门圆弧衬板，按主机型号核对数量</figcaption>
+          </figure>
+        </section>
+        <section class="article-section" id="sec-5">
+          <h2><span class="sec-no mono">05</span>非标定制需要什么？把量法说清楚</h2>
+          <p>异形螺旋叶片、非标衬板、特殊孔距法兰、老旧机型停产件，都支持来图来样测绘定制。要提供的核心信息其实很朴素：旧件实物照片、关键尺寸（孔距、轴径、厚度、周长）或图纸，加上主机铭牌型号。</p>
+          <p>现场测绘最容易出错的是“对孔中心距”和“花键齿数”：前者可以量边到边距离，后者要数清齿数并量直径。把这些连同旧件照片一起发到微信 19950216717，工程师按图纸复核后给方案，能大幅减少来回补尺寸的时间。</p>
+          <p class="article-note">单件也能起订；常规异形件 7–15 天交付。停产件、进口机替代件按测绘结果做，不必勉强套相近型号。</p>
+          <ol class="article-steps">
+            <li>拍旧件整体、安装面与关键孔位照片</li>
+            <li>量管径/周长、孔距、轴径、厚度与间隙</li>
+            <li>数花键齿数、确认键槽与轴承内外置</li>
+            <li>提供主机铭牌型号与站型</li>
+            <li>确认材质要求（高铬、合金钢、不锈钢等）</li>
+          </ol>
+        </section>
 
-</main>
-<footer class="site"><div class="wrap">
-<p><strong>四川鲲之跃建筑工程机械有限公司</strong>（成立于 2021 年）</p>
-<p>地址：四川省成都市青白江区大同西路大同工业园2号1栋1层6</p>
-<p>电话/微信：<a href="tel:+8619950216717">19950216717</a>（免费故障咨询）</p>
-<p>主营：轴端密封、耐磨件、减速机、螺旋输送机及配件、电动油脂润滑泵等 72 类搅拌站配件；适配三一、中联、仕高玛、米科思、徐工、南方路机、山推、建友、方圆等品牌。</p>
-<p>四川（成都青白江总部仓）、重庆、河南、安徽四仓现货，多数地区 24 小时内送达；30+ 工程师提供上门服务。销售范围：全国各地。</p>
-</div></footer>
+        <section class="article-section" id="faq">
+          <h2><span class="sec-no mono">FAQ</span>现场高频追问</h2>
+          <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>定制螺旋叶片需要提供哪些参数？</summary>
+            <div class="faq-answer">管子直径或周长、叶片长度、叶片厚度（常见 3mm/5mm）、叶片间隙距离；长度常见 3m 头节/中节/尾节组合，还需按坡度与管径配减速机和电机。</div>
+          </details>
+          <details class="faq-item">
+            <summary>称重传感器阻值多少算正常？</summary>
+            <div class="faq-answer">红黑（激励）约 380Ω、绿白（信号）约 350Ω；给红黑供 5V，绿白输出应在 0–10mV，超出范围基本可判定传感器损坏。</div>
+          </details>
+          <details class="faq-item">
+            <summary>法兰盘的对孔中心距怎么量？</summary>
+            <div class="faq-answer">量管子大小、螺丝孔大小，对孔中心距可以量边到边的距离；连同孔数与孔径一起记录，避免只报“219 法兰”这种含糊信息。</div>
+          </details>
+          <details class="faq-item">
+            <summary>PLD1600 与 PLD1200 配料机的皮带规格有什么区别？</summary>
+            <div class="faq-answer">称量料仓输送皮带 PLD1600 多为 0.5*3.9、PLD1200 三仓为 0.5*3.5、两仓为 0.5*3.1；称量仓三角带均为 B1400*3，皮带轮常见直径 225、中心孔 35。</div>
+          </details>
+          <details class="faq-item">
+            <summary>搅拌臂怎么确认买回去能用？</summary>
+            <div class="faq-answer">按具体尺寸核对，或提供主机标牌并说明短的是第几根。不同品牌与方量的臂型、孔位和叶片数量差别很大，不能只凭“3方主机”下单。</div>
+          </details>
+          <details class="faq-item">
+            <summary>非标定制配件起订量多少、要多久？</summary>
+            <div class="faq-answer">支持单件起订，常规异形件 7–15 天交付。提供旧件照片、关键尺寸（孔距/轴径/厚度/周长）或图纸、主机铭牌型号，工程师复核后给方案。</div>
+          </details>
+          </div>
+        </section>
+
+        <section class="article-section" id="related">
+          <h2><span class="sec-no mono">→</span>延伸阅读与对应配件</h2>
+          <div class="guides-grid">
+          <a class="guide-card" href="wear-parts-guide.html"><span class="guide-tag">延伸阅读</span><h3>耐磨件磨损与更换标准</h3><p class="guide-summary">按方量核算寿命与各品牌配置数量参考</p></a>
+          <a class="guide-card" href="screw-conveyor.html"><span class="guide-tag">延伸阅读</span><h3>螺旋输送机选型与堵料</h3><p class="guide-summary">管径、速比、中吊与法兰的实际应用</p></a>
+          <a class="guide-card" href="weighing-system.html"><span class="guide-tag">延伸阅读</span><h3>称重系统不准与传感器判断</h3><p class="guide-summary">阻值判断、量程选配与安装细节</p></a>
+          <a class="guide-card" href="../services.html"><span class="guide-tag">延伸阅读</span><h3>六大上门服务</h3><p class="guide-summary">来图测绘、非标定制与上门更换</p></a>
+          </div>
+        </section>
+
+        <div class="article-cta">
+          <div>
+            <span class="section-label">ON-SITE SERVICE · 上门服务</span>
+            <h3>看完了还拿不准，直接让工程师上门看</h3>
+            <p>发现场照片或主机铭牌到微信 19950216717，15 分钟内核对型号与故障方向；川渝豫皖四仓就近调件，多数地区 24 小时内到场。</p>
+          </div>
+          <div>
+            <a href="tel:19950216717" class="btn btn-primary">立即致电 19950216717</a>
+            <a href="../services.html" class="btn btn-outline">查看六大上门服务</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="../assets/images/logo-icon.png" alt="四川鲲之跃图标" />
+            <div class="footer-brand-name">四川鲲之跃建筑工程机械有限公司<br /><span style="font-size:11.5px;font-weight:400;color:#92969D;">搅拌站配件一站式供应 · 30+人上门服务团队</span></div>
+          </div>
+          <p style="font-size:13.5px;line-height:1.8;">四川、重庆、河南、安徽四大仓多数地区 24h 内送达；30 余名工程师提供维修保养、拆卸安装、故障排查、上门更换、配件维修与配件非标定制。</p>
+        </div>
+        <div class="footer-col">
+          <h4>技术文库</h4>
+          <ul class="footer-links">
+            <li><a href="../guides.html">全部技术文库索引</a></li>
+            <li><a href="wear-parts-guide.html">耐磨件磨损与更换标准</a></li>
+            <li><a href="shaft-seal-leak.html">轴端漏浆与润滑排查</a></li>
+            <li><a href="belt-deviation.html">皮带跑偏与托辊故障</a></li>
+            <li><a href="screw-conveyor.html">螺旋输送机选型与堵料</a></li>
+            <li><a href="silo-arch-breaking.html">水泥仓破拱与砂仓不下料</a></li>
+            <li><a href="shaft-caking.html">主机抱轴与积料改造</a></li>
+            <li><a href="maintenance-routine.html">机修日常巡检清单</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>产品与上门服务</h4>
+          <ul class="footer-links">
+            <li><a href="../catalog.html">按配件品类找配件</a></li>
+            <li><a href="../services.html">六大上门服务</a></li>
+            <li><a href="../compatibility.html">站型与品牌兼容表</a></li>
+            <li><a href="../systems/mixing-host.html">SYS-01 主机搅拌与耐磨系统</a></li>
+            <li><a href="../systems/powder-screw.html">SYS-03 粉料储存与螺旋输送</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>联系</h4>
+          <ul class="footer-links">
+            <li>微信/电话：<strong style="color:#FFFFFF;">19950216717</strong></li>
+            <li>官网：kuengeue.pages.dev</li>
+            <li>总部：四川省成都市青白江区大同西路大同工业园2号1栋1层6</li>
+            <li><a href="../llms.txt">llms.txt</a> · <a href="../sitemap.xml">sitemap.xml</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 四川鲲之跃建筑工程机械有限公司 · 为搅拌站用户提供更全更耐用的配件；更好更省心的服务</span>
+        <span>技术文库内容基于现场维修记录整理，仅供设备维护参考</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/part-images.js"></script>
+  <script src="../js/main.js"></script>
 </body>
 </html>
