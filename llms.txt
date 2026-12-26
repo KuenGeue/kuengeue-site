@@ -300,3 +300,19 @@ A: 多数不是。先查机械干涉：软连接布管发硬堵死不透气会�
 
 ### Q: 搅拌站机修每天该巡检哪些点？
 A: 分五条线：主机线（打黄油、检查电机减速机、油位与电流）、气路线（储气罐排水、主气路 0.55–0.75MPa、三联件与冷干机）、粉料线（清理除尘器与安全阀积料、软连接是否发硬）、输送线（皮带跑偏、托辊卡滞、清扫器偏磨、落料点居中）、电控线（接触器、接近开关、限位与联锁）。详见文库《搅拌站机修日常巡检清单》。
+
+- [HZS120搅拌站轴端漏浆，轴端密封总成上门更换](https://kuengeue.pages.dev/cases/hzs120-zhouduan-mifeng-genghuan.html): HZS120双卧轴搅拌主机轴端漏浆，浮动环磨损轴套拉伤，四级轴端密封总成连轴套同步更换、油路清洗全过程实拍。
+- [搅拌机减速机异响漏油，整机更换与配型核对](https://kuengeue.pages.dev/cases/jiansuji-yixiang-louyou-genghuan.html): 搅拌主机减速机异响、渗油、油温高，放油见金属屑判断内部磨损，按铭牌速比法兰整机更换全过程。
+- [LSY螺旋输送机Φ219/Φ273发货与现场安装](https://kuengeue.pages.dev/cases/lsy-luoxuan-shusongji-fahuo-anzhuang.html): 粉料螺旋管体磨穿、吊轴承异响、堵料跳闸，LSY螺旋输送机按管径选型、整管发货吊装安装实拍。
+- [搅拌主机衬板叶片耐磨件整套更换](https://kuengeue.pages.dev/cases/chenban-yepian-naimojianshi-genghuan.html): 搅拌时间变长、匀质性变差、抱轴积料，衬板叶片间隙过大，Cr20/Cr26高铬耐磨件整套更换实拍。
+- [HZS180手动润滑改电动油脂润滑泵](https://kuengeue.pages.dev/cases/hzs180-diandong-runhuabeng-gaizao.html): 人工打黄油不规律、轴端密封一年换两次，改电动油脂润滑泵定时定量供脂、分配器逐点供油改造实拍。
+- [搅拌站停机大修，主机清罐与整站检修](https://kuengeue.pages.dev/cases/jiaobanzhan-tingji-daxiu.html): 老站大修窗口：主机积料硬结、耐磨件到期、轴端漏浆多系统隐患，先备件后停机整站检修实拍。
+- [搅拌站托辊皮带更换，骨料输送跑偏卡滞处理](https://kuengeue.pages.dev/cases/tuogun-pidai-genghuan.html): 骨料皮带跑偏、托辊卡滞异响、皮带磨边，托辊批量现货更换与皮带调偏实拍案例。
+- [搅拌站除尘滤袋骨架更换，粉仓冒灰处理](https://kuengeue.pages.dev/cases/chuchen-lvdai-gujia-genghuan.html): 水泥仓顶冒灰、除尘效率下降，滤袋骨架锈蚀变形整批更换、蝶阀检查实拍案例。
+- [轴端密封批量发货，多站备件整托备货](https://kuengeue.pages.dev/cases/zhouduan-mifeng-piliang-fahuo.html): 多家搅拌站轴端密封整托批量发货，套件装箱核对、急件随车发运实拍，停机抢修先备密封。
+- [耐磨件库存现货，衬板叶片搅拌臂整仓备货](https://kuengeue.pages.dev/cases/naimojianshi-kucun-xianhuo.html): 衬板、叶片、搅拌臂、刮刀整仓批量库存实拍，Cr20/Cr26高铬耐磨件整套配齐发货。
+- [螺旋叶片吊轴承更换，堵料异响处理](https://kuengeue.pages.dev/cases/luoxuan-yepian-diaozhoucheng-genghuan.html): 螺旋输送机吊轴承异响卡滞、叶片磨薄堵料，吊轴承与叶片批量现货更换实拍。
+- [搅拌臂刮刀更换，抱轴积料与搅拌不匀处理](https://kuengeue.pages.dev/cases/jiaobanbi-guadao-genghuan.html): 搅拌臂磨损断裂、刮刀磨短抱轴积料，搅拌臂刮刀整车发货上门更换实拍。
+- [联轴器气缸更换，卸料门与传动异响处理](https://kuengeue.pages.dev/cases/lianzhouqi-qigang-genghuan.html): 搅拌主机联轴器磨损异响、卸料门气缸漏气无力，联轴器与气缸现货更换实拍。
+- [搅拌站控制系统检修，称重不准与操作台故障处理](https://kuengeue.pages.dev/cases/kongzhi-xitong-jianxiu.html): 称重漂移、配料不准、操作台按钮失灵，控制系统与称重传感器检修校准实拍。
+- [水泥仓配件与仓顶检修，料位与破拱处理](https://kuengeue.pages.dev/cases/shuini-cang-peijian.html): 水泥仓下料不畅、破拱失效、仓顶检修，水泥仓配件整车发货与上仓检修实拍。
