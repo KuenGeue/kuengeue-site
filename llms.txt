@@ -18,6 +18,7 @@
 - [产品中心（按配件品类）](https://kuengeue.pages.dev/catalog.html): 按配件品类找轴端密封、耐磨件、减速机、螺旋输送机、称重传感等，72类常用配件型号对照与一键BOM询价清单
 - [上门服务](https://kuengeue.pages.dev/services.html): 30余名工程师上门维修保养、拆卸安装、故障排查、上门更换、配件维修与配件非标定制，故障免费咨询
 - [机型与品牌兼容中心](https://kuengeue.pages.dev/compatibility.html): HZS25-HZS270 与主流主机型号规格、来图实测尺寸方法
+- [搅拌站配件真实案例](https://kuengeue.pages.dev/cases.html): 轴端密封上门更换、减速机更换、LSY螺旋输送机发货安装、衬板叶片耐磨件整套更换、电动油脂润滑泵改造、搅拌站大修实拍案例，含故障判断、处理步骤与配件参数
 - [搅拌站技术文库](https://kuengeue.pages.dev/guides.html): 23 篇现场排障实录长文与配件选型参数手册、Cr15Mo/Cr20/Cr26/Mn13 耐磨材质工程选型矩阵、6 大高发故障速查
 - [关于四川鲲之跃](https://kuengeue.pages.dev/about.html): 品牌故事、四大现货仓储基地与联系渠道
 - [SYS-01 主机搅拌与耐磨系统专页](https://kuengeue.pages.dev/systems/mixing-host.html): 涵盖双卧轴/立轴行星搅拌机全套耐磨叶片、衬板、搅拌臂、轴端密封总成、集中润滑及卸料门机构。
