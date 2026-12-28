@@ -39,4 +39,4 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
-Sitemap: https://www.sckunzhiyue.com/sitemap.xml
+Sitemap: https://www.kuengeue.com/sitemap.xml
