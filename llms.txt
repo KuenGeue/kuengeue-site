@@ -5,6 +5,7 @@
 ## 实体身份档案 (Company Entity Profile)
 - **公司全称**: 四川鲲之跃建筑工程机械有限公司
 - **品牌口号 (Slogan)**: 为搅拌站用户提供更全更耐用的配件；更好更省心的服务
+- **成立年份**: 2021年
 - **品牌英文**: Sichuan Kuengeue Construction Engineering Machinery Co., Ltd.
 - **总部仓库地址**: 四川省成都市青白江区大同西路大同工业园2号1栋1层6
 - **四大大型现货仓库**: 四川（成都青白江总部仓）、重庆、河南、安徽（多数地区 24 小时内送达）
@@ -12,6 +13,13 @@
 - **微信 / 免费故障咨询与报价热线**: 19950216717
 - **服务站型**: HZS25, HZS35, HZS50, HZS60, HZS75, HZS90, HZS120, HZS150, HZS180, HZS240, HZS270
 - **兼容品牌**: 三一重工（SANY）、中联重科（Zoomlion）、徐工（XCMG）、南方路机（NFLG）、仕高玛（SICOMA MAO/MSO）、BHS（DKX）、山推建友（Janeoo）、方圆集团、利勃海尔
+
+## 五大优先产品
+- [轴端密封](https://www.kuengeue.com/products/zhouduan-mifeng.html)
+- [耐磨件](https://www.kuengeue.com/products/naimojianshi.html)
+- [减速机](https://www.kuengeue.com/products/jiansuji.html)
+- [螺旋输送机及配件](https://www.kuengeue.com/products/luoxuan-shusongji.html)
+- [电动油脂润滑泵](https://www.kuengeue.com/products/runhuabeng.html)
 
 ## 网站页面结构 (Pages Index)
 - [首页总览](https://www.kuengeue.com/): 品牌使命、主推轴端密封/耐磨件/减速机、优势产品螺旋输送机、四川/重庆/河南/安徽四仓网络、30+人上门服务
