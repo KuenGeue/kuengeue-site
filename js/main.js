@@ -199,7 +199,7 @@
         <div style="text-align:center;padding:48px 16px;color:#64748B;">
           <p style="font-weight:600;color:#0F172A;margin-bottom:6px;">暂未添加待询价配件</p>
           <p style="font-size:13.5px;margin-bottom:18px;">您可以在8大系统专页或产品中心中将所需配件加入清单，一次打包发微信核价。</p>
-          <a href="${BASE}catalog.html" class="btn btn-primary btn-sm">浏览8大系统配件中心</a>
+          <a href="${BASE}catalog" class="btn btn-primary btn-sm">浏览8大系统配件中心</a>
         </div>
       `;
       return;
