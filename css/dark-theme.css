@@ -22,3 +22,7 @@ img{max-width:100%}
 
 /* 公司荣誉牌匾按主体比例填满 */
 .honor-item img{aspect-ratio:1200/735 !important;object-fit:cover !important;}
+
+/* 图片整改2026-12-28:主体完整不裁切,留边显示 */
+.part-card-media img,.subsystem-thumb img,.service-card .service-media img,.library-media img,.core-media img,.h-cat-media img,.h-prod-media img,.article-figure img,.custom-band-media img,.card-photo{object-fit:contain !important;background:#fff !important;padding:10px !important;box-sizing:border-box !important}
+.honor-item img{aspect-ratio:3/2 !important;object-fit:contain !important;background:#f7f4ec !important;padding:12px !important;box-sizing:border-box !important}
