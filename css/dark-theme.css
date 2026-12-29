@@ -19,3 +19,6 @@ img{max-width:100%}
  h1{line-height:1.25}
  .article-cta{padding:26px 20px}
 }
+
+/* 公司荣誉牌匾按主体比例填满 */
+.honor-item img{aspect-ratio:1200/735 !important;object-fit:cover !important;}
